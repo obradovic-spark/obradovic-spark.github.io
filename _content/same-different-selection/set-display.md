@@ -28,7 +28,7 @@
               <ul class="task-flow-kept">
                 <li>Children's ability to tell/identify the distinctive feature variations present in a set of cards.</li>
               </ul>              
-              <p class="task-flow-more">See more on the <hi><i><b><a href="#information-collected">Information collected and data processing</a></b></i></hi> section.</p>
+              <p class="task-flow-more">See more on the <hi><i><b><a href="#task-data-and-metrics">Task data and metrics</a></b></i></hi> section.</p>
             </div>
           </div>
           <figure class="task-flow-shot">
@@ -52,7 +52,7 @@
               <ul class="task-flow-kept">
                 <li>Children's understanding of the matching task.</li>
               </ul>
-              <p class="task-flow-more">See more on the <hi><i><b><a href="#information-collected">Information collected and data processing</a></b></i></hi> section.</p>
+              <p class="task-flow-more">See more on the <hi><i><b><a href="#task-data-and-metrics">Task data and metrics</a></b></i></hi> section.</p>
             </div>
           </div>
           <figure class="task-flow-shot">
@@ -78,7 +78,7 @@
                 <li>Cognitive flexibility: Do children match figures across different dimensions?</li>
                 <li>Working memory: Do children repeat old selections?</li>
               </ul>
-              <p class="task-flow-more">See more on the <hi><i><b><a href="#information-collected">Information collected and data processing</a></b></i></hi> section.</p>
+              <p class="task-flow-more">See more on the <hi><i><b><a href="#task-data-and-metrics">Task data and metrics</a></b></i></hi> section.</p>
             </div>
           </div>
           <figure class="task-flow-shot">
@@ -110,7 +110,7 @@
               <ul class="task-flow-kept">
                 <li>To be added.</li>
               </ul>
-              <p class="task-flow-more">See more on the <hi><i><b><a href="#information-collected">Information collected and data processing</a></b></i></hi> section.</p>
+              <p class="task-flow-more">See more on the <hi><i><b><a href="#task-data-and-metrics">Task data and metrics</a></b></i></hi> section.</p>
             </div>
           </div>
           <figure class="task-flow-shot">
@@ -136,7 +136,7 @@
                 <li>Cognitive flexibility: Do children match figures across different dimensions?</li>
                 <li>Working memory: Do children repeat old selections?</li>
               </ul>
-              <p class="task-flow-more">See more on the <hi><i><b><a href="#information-collected">Information collected and data processing</a></b></i></hi> section.</p>
+              <p class="task-flow-more">See more on the <hi><i><b><a href="#task-data-and-metrics">Task data and metrics</a></b></i></hi> section.</p>
             </div>
           </div>
           <figure class="task-flow-shot">
@@ -162,7 +162,7 @@
                 <li>Cognitive flexibility: Do children match figures across different dimensions?</li>
                 <li>Working memory: Do children repeat old selections?</li>
               </ul>
-              <p class="task-flow-more">See more on the <hi><i><b><a href="#information-collected">Information collected and data processing</a></b></i></hi> section.</p>
+              <p class="task-flow-more">See more on the <hi><i><b><a href="#task-data-and-metrics">Task data and metrics</a></b></i></hi> section.</p>
             </div>
           </div>
           <figure class="task-flow-shot">

@@ -1,1 +1,2 @@
-Curiosity and <b>Exploration</b>
+- Curiosity
+- Exploration

@@ -1086,7 +1086,7 @@
                 <li>Every element clicked and when (timestamp)</li>                
                 <li>Whether the child tried to exit and changed their mind (i.e., clicked X button and then "Cancel")</li>
               </ul>
-              <p class="task-flow-more">See more on the <hi><i><b><a href="#information-collected">Information collected and data processing</a></b></i></hi> section.</p>
+              <p class="task-flow-more">See more on the <hi><i><b><a href="#task-data-and-metrics">Task data and metrics</a></b></i></hi> section.</p>
             </div>
           </div>
           <figure class="task-flow-shot">
@@ -1109,7 +1109,7 @@
                 <li>Children's ability to identify which of the three <strong>probabilistic stimuli</strong> is activated <u>most</u> and <u>least</u> often.</li>
                 <li>Children's ability to identify the <strong>predictive</strong> nature of the color-changing input.</li>
               </ul>
-              <p class="task-flow-more">See more on the <hi><i><b><a href="#information-collected">Information collected and data processing</a></b></i></hi> section.</p>
+              <p class="task-flow-more">See more on the <hi><i><b><a href="#task-data-and-metrics">Task data and metrics</a></b></i></hi> section.</p>
             </div>
           </div>
           <figure class="task-flow-shot">
