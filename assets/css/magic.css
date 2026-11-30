@@ -2136,7 +2136,8 @@ body[data-active-task="challenge-preference"] {
   font-weight: 800;
 }
 
-.var-table .var-table-from .tt .var-kt1 {
+.var-table .var-table-from .tt .var-kt1,
+.var-group-note .var-kt1 {
   color: #e11d48;
   font-weight: 800;
 }
