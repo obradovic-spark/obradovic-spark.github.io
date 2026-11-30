@@ -79,7 +79,14 @@
     <span class="var-group-title">Knowledge test (KT) responses</span>
     <span class="var-group-blurb">10 questions after exploration</span>
   </p>
-  <p class="var-group-note"><span class="var-kt1">kt1</span> covers the first 7 items, where children click the input linked to each distinctive output. <span class="var-kt1">kt2</span> covers the last 3 items and tests contingency understanding: children identify which of the three probabilistic inputs has the lowest and highest chance of activating its output, and they are asked about the predictive stimuli, where the color of the input announces the next color of the output.</p>
+  <div class="var-group-note">
+    <p>These responses are split across three groups of columns in the data file:</p>
+    <ul>
+      <li><span class="var-kt1">kt1</span> covers items 1-7. Children are asked to click the input that activates each distinctive output. Children can press anywhere on the board.</li>
+      <li><span class="var-kt1">kt2</span> covers items 8 and 9. Children are asked to identify the probabilistic output that activates the least (item 8) and the most (item 9). Answer choices are limited to the three probabilistic inputs.</li>
+      <li>Item 10 is logged separately (<tt>answer</tt>, <tt>rt</tt>). Children are asked to identify the output state predicted by the input state of the predictive contingency (the color of the input predicts the color of the output). Children are presented with 3 answer choices.</li>
+    </ul>
+  </div>
   <table class="var-table">
     <thead>
       <tr>
@@ -91,17 +98,17 @@
     <tbody>
       <tr>
         <td class="var-table-label">Item number</td>
-        <td class="var-table-from"><tt>bb_<span class="var-kt1">kt1</span>_question_num</tt> (items 1-7)<br><tt>bb_<span class="var-kt1">kt2</span>_question_num</tt> (items 8-10)</td>
+        <td class="var-table-from"><tt>bb_<span class="var-kt1">kt1</span>_question_num</tt> (items 1-7)<br><tt>bb_<span class="var-kt1">kt2</span>_question_num</tt> (items 8-9)</td>
         <td class="var-table-def">Question number</td>
       </tr>
       <tr>
         <td class="var-table-label">Response</td>
-        <td class="var-table-from"><tt>bb_<span class="var-kt1">kt1</span>_click_object</tt> (items 1-7)<br><tt>bb_<span class="var-kt1">kt2</span>_click_object</tt> (items 8-10)</td>
-        <td class="var-table-def">Object clicked in response to each question.</td>
+        <td class="var-table-from"><tt>bb_<span class="var-kt1">kt1</span>_click_object</tt> (items 1-7)<br><tt>bb_<span class="var-kt1">k2t</span>_click_object</tt> (items 8-9)<br><tt>answer</tt> (item 10)</td>
+        <td class="var-table-def">Object clicked in each item.</td>
       </tr>
       <tr>
         <td class="var-table-label">Response time</td>
-        <td class="var-table-from"><tt>bb_<span class="var-kt1">kt1</span>_click_time</tt> (items 1-7)<br><tt>bb_<span class="var-kt1">kt2</span>_click_time</tt> (items 8-10)</td>
+        <td class="var-table-from"><tt>bb_<span class="var-kt1">kt1</span>_click_time</tt> (items 1-7)<br><tt>bb_<span class="var-kt1">kt2</span>_click_time</tt> (items 8-9)<br><tt>rt</tt> (item 10)</td>
         <td class="var-table-def">Time in seconds since the item starts.</td>
       </tr>
     </tbody>

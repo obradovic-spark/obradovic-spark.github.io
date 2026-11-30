@@ -2063,6 +2063,23 @@ body[data-active-task="challenge-preference"] {
   line-height: 1.4;
 }
 
+.var-group-note > p {
+  margin: 0 0 0.35rem;
+}
+
+.var-group-note > ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.var-group-note > ul > li {
+  margin: 0 0 0.28rem;
+}
+
+.var-group-note > ul > li:last-child {
+  margin-bottom: 0;
+}
+
 .var-table {
   width: 100%;
   border-collapse: collapse;
@@ -2121,7 +2138,8 @@ body[data-active-task="challenge-preference"] {
 
 .var-table .var-table-from .tt,
 .var-table-name .tt,
-.var-inventory .tt {
+.var-inventory .tt,
+.var-group-note .tt {
   display: inline;
   color: var(--task-accent-deep);
   background: color-mix(in srgb, var(--task-accent) 14%, transparent);
