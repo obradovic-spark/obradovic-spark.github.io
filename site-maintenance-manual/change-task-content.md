@@ -12,11 +12,9 @@ Examples:
 - `_content/busy-board/some-results.md` — markdown list of key findings (one sentence per bullet)
 - `_content/busy-board/task-validation.md`
 - `_content/busy-board/subcomponent-measured.md` — bullet list shown under **Target construct** at the end of **Task coverage**
-- `_content/busy-board/variables-stored-short.md` — short raw-variable list under **Variables stored** (two-column `var-table`)
-- `_content/busy-board/variables-stored-short.md` — variables inventory under **Variables stored** (subsection dropdowns on Busy Board)
-- `_content/busy-board/processed-data-short.md` — short processed-variable list under **Processed data**
-- `_content/busy-board/processed-data-full.md` — full processed inventory in the in-page dropdown under **Processed data**
-- `_content/busy-board/variables-recorded-full.md` — legacy full variables page at `/<task>/variables/` (optional; main UI now uses the in-page dropdowns)
+- `_content/busy-board/variables-stored-short.md` — variables inventory under **Variables stored** (category dropdowns)
+- `_content/busy-board/processed-data-short.md` — processed inventory under **Processed data** (category dropdowns with full `var-table--full` lists)
+- `_content/busy-board/variables-recorded-full.md` — legacy full variables page at `/<task>/variables/` (optional)
 - `_content/busy-board/performance-metrics.md`
 - `_content/busy-board/ages.md`
 - `_content/busy-board/languages.md`
@@ -35,11 +33,11 @@ Text shared across every task lives in **`_content/shared-text/`**:
 - `variables-1.md` — intro above **Variables stored** (raw CSV / filename)
 - `processed-1.md` — intro above **Processed data**
 
-## Full variable list / data pipeline
+## Variable inventories / data pipeline
 
 Under **Variables stored** and **Processed data**:
 
-- A short list (`*-short.md`) plus an in-page dropdown full inventory (`*-full.md`), same open/close pattern as the Busy Board Form A/B panels
+- Category dropdowns in `variables-stored-short.md` and `processed-data-short.md` (Busy Board uses `var-group` panels; processed tables use the pink section column via `var-table--full`)
 
 After **Performance metrics**:
 

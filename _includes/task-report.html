@@ -136,18 +136,6 @@
       {% include _includes/helpers/tagged-markdown.html text=include.processed_data_short %}
     </div>
 
-    <details class="io-map-panel var-inventory-panel">
-      <summary class="report-subheading io-map-heading" id="processed-data-full-title">
-        <span class="io-map-mark" aria-hidden="true"></span>
-        <span class="io-map-heading-text">Full list of processed data</span>
-        <span class="io-map-hint io-map-hint--show">(Click here to display)</span>
-        <span class="io-map-hint io-map-hint--hide">(Click to hide)</span>
-      </summary>
-      <div class="report-body var-inventory" aria-labelledby="processed-data-full-title">
-        {% include _includes/helpers/tagged-markdown.html text=include.processed_data_full %}
-      </div>
-    </details>
-
     <h3 class="report-subheading">Performance metrics</h3>
     <div class="report-body report-body--indexed">
       {% include _includes/helpers/tagged-markdown.html text=include.performance_metrics %}

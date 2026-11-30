@@ -14,7 +14,6 @@ Requires includes_dir: "." in _config.yml.
 {% assign path_subcomponent_measured = '_content/' | append: task | append: '/subcomponent-measured.md' %}
 {% assign path_variables_stored_short = '_content/' | append: task | append: '/variables-stored-short.md' %}
 {% assign path_processed_data_short = '_content/' | append: task | append: '/processed-data-short.md' %}
-{% assign path_processed_data_full = '_content/' | append: task | append: '/processed-data-full.md' %}
 {% assign path_performance_metrics = '_content/' | append: task | append: '/performance-metrics.md' %}
 {% assign path_ages = '_content/' | append: task | append: '/ages.md' %}
 {% assign path_languages = '_content/' | append: task | append: '/languages.md' %}
@@ -32,7 +31,6 @@ Requires includes_dir: "." in _config.yml.
 {% capture subcomponent_measured %}{% include {{ path_subcomponent_measured }} %}{% endcapture %}
 {% capture variables_stored_short %}{% include {{ path_variables_stored_short }} %}{% endcapture %}
 {% capture processed_data_short %}{% include {{ path_processed_data_short }} %}{% endcapture %}
-{% capture processed_data_full %}{% include {{ path_processed_data_full }} %}{% endcapture %}
 {% capture performance_metrics %}{% include {{ path_performance_metrics }} %}{% endcapture %}
 {% capture ages %}{% include {{ path_ages }} %}{% endcapture %}
 {% capture languages %}{% include {{ path_languages }} %}{% endcapture %}
@@ -54,7 +52,6 @@ Requires includes_dir: "." in _config.yml.
    variables_stored_short=variables_stored_short
    processed_intro=processed_intro
    processed_data_short=processed_data_short
-   processed_data_full=processed_data_full
    performance_metrics=performance_metrics
    ages=ages
    languages=languages
