@@ -2224,6 +2224,21 @@ details.var-group[open] > summary.var-group-heading {
 .var-table--full th,
 .var-table--full td {
   padding: 0.42rem 0.65rem;
+  vertical-align: middle;
+}
+
+.var-table--full .var-table-label,
+.var-table--full .var-table-from {
+  vertical-align: middle;
+}
+
+.var-table--full .var-table-def-list {
+  margin: 0.35rem 0 0;
+  padding-left: 1.15rem;
+}
+
+.var-table--full .var-table-def-list li {
+  margin: 0.15rem 0;
 }
 
 .var-table--full thead th {
@@ -2240,17 +2255,51 @@ details.var-group[open] > summary.var-group-heading {
   border-top: none;
 }
 
-.var-table--full .var-table-section {
+.var-table--full .var-table-section,
+.var-table--full .var-table-kind {
   width: 2.35rem;
   max-width: 2.35rem;
   padding: 0.55rem 0.2rem !important;
   vertical-align: middle;
   text-align: center;
-  background: color-mix(in srgb, var(--task-accent, #ec4899) 10%, #e7e5e4);
   border-right: 1.5px solid #d6d3d1;
 }
 
-.var-table--full thead .var-table-section {
+.var-table--full .var-table-section {
+  background: color-mix(in srgb, var(--task-accent, #ec4899) 10%, #e7e5e4);
+}
+
+.var-table--full .var-table-kind {
+  background: color-mix(in srgb, var(--task-accent, #ec4899) 5%, #f5f5f4);
+}
+
+/* Recoded: softer blush pink; Created: deeper rose pink */
+.var-table--full .var-table-kind--recoded {
+  background: color-mix(in srgb, var(--task-accent, #ec4899) 8%, #faf5f7);
+}
+
+.var-table--full .var-table-kind--created {
+  background: color-mix(in srgb, var(--task-accent, #ec4899) 18%, #fce7f3);
+}
+
+.var-table--full .var-table-kind--recoded .var-table-kind-label {
+  color: color-mix(in srgb, var(--task-accent-deep, #be185d) 70%, #9f1239);
+}
+
+.var-table--full .var-table-kind--created .var-table-kind-label {
+  color: var(--task-accent-deep, #be185d);
+}
+
+.var-table--full .var-table-kind--recoded .var-table-kind-diamond {
+  color: color-mix(in srgb, var(--task-accent, #ec4899) 40%, #d6d3d1);
+}
+
+.var-table--full .var-table-kind--created .var-table-kind-diamond {
+  color: color-mix(in srgb, var(--task-accent, #ec4899) 70%, #be185d);
+}
+
+.var-table--full thead .var-table-section,
+.var-table--full thead .var-table-kind {
   background: color-mix(in srgb, var(--task-accent, #ec4899) 16%, #f5f5f4);
   border-right: 1.5px solid color-mix(in srgb, var(--task-accent, #ec4899) 28%, #d6d3d1);
 }
@@ -2266,6 +2315,41 @@ details.var-group[open] > summary.var-group-heading {
   line-height: 1.15;
   color: var(--task-accent-deep, #be185d);
   white-space: nowrap;
+}
+
+/* Tall kind column: stretch a repeated label stack to the rowspan height */
+.var-table--full tbody td.var-table-kind {
+  height: 1px;
+}
+
+.var-table--full .var-table-kind-stack {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  box-sizing: border-box;
+  height: 100%;
+  padding: 0.35rem 0;
+}
+
+.var-table--full .var-table-kind-label {
+  display: inline-block;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1.15;
+  color: color-mix(in srgb, var(--task-accent-deep, #be185d) 78%, #57534e);
+  white-space: nowrap;
+}
+
+.var-table--full .var-table-kind-diamond {
+  flex: 0 0 auto;
+  font-size: 0.5rem;
+  line-height: 1;
+  color: color-mix(in srgb, var(--task-accent, #ec4899) 55%, #a8a29e);
 }
 
 .var-table--full .var-table-label {
@@ -2286,6 +2370,10 @@ details.var-group[open] > summary.var-group-heading {
 
 .var-table--full tbody tr.var-table-section-start:first-child > td {
   border-top: none !important;
+}
+
+.var-table--full tbody tr.var-table-kind-start > td:not(.var-table-section) {
+  border-top: 2px solid color-mix(in srgb, var(--task-accent, #ec4899) 55%, #a8a29e) !important;
 }
 
 .report-body .note,
