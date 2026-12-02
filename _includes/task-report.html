@@ -142,8 +142,7 @@
     </div>
 
     <div class="info-section-links">
-      {% assign pipeline_body = include.data_processing_pipeline | strip %}
-      {% if pipeline_body != "" %}
+      {% if include.task == "busy-board" %}
       <details class="io-map-panel pipeline-panel">
         <summary class="pipeline-link-btn" id="data-processing-pipeline-title">
           <span class="pipeline-link-btn-line">Data processing</span>
@@ -152,7 +151,7 @@
           <span class="io-map-hint io-map-hint--hide">(Click to hide)</span>
         </summary>
         <div class="pipeline-panel-body" aria-labelledby="data-processing-pipeline-title">
-          {% include _includes/helpers/tagged-markdown.html text=include.data_processing_pipeline %}
+          {% include _content/busy-board/data-processing-pipeline.md %}
         </div>
       </details>
       {% else %}
