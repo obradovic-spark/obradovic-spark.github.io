@@ -944,6 +944,123 @@ body[data-active-task="challenge-preference"] {
   scroll-margin-top: 1.5rem;
 }
 
+.set-display--single {
+  width: 100%;
+  max-width: 28rem;
+  margin: 0 auto 1.75rem;
+  scroll-margin-top: 1.5rem;
+}
+
+.set-display-single {
+  margin: 0;
+  padding: 0.4rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) - 0.15rem);
+  box-shadow: var(--shadow);
+}
+
+.set-display-single img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.25rem;
+}
+
+.format-screen-flow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem 0.9rem;
+  margin: 1.05rem 0 0.15rem;
+}
+
+.format-screen-flow__shot {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  flex: 0 0 28rem;
+  width: 28rem;
+  max-width: 28rem;
+  min-width: 0;
+  padding: 0.45rem;
+  background: #e7e5e4;
+  border: 2px solid #a8a29e;
+  border-radius: calc(var(--radius) - 0.15rem);
+  box-shadow: none;
+  box-sizing: border-box;
+}
+
+.format-screen-flow__shot--solo {
+  flex-basis: 28rem;
+  width: 28rem;
+  max-width: 28rem;
+}
+
+.format-screen-flow__shot--item {
+  padding: 0;
+  overflow: hidden;
+  border: 2px solid var(--task-accent-deep, #c2410c);
+  background: color-mix(in srgb, var(--task-accent, #f97316) 10%, var(--surface));
+  box-shadow: var(--shadow);
+}
+
+.format-screen-flow__item-label {
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 0.45rem 0.65rem;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 0.92rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
+  color: #fff;
+  background: var(--task-accent-deep, #c2410c);
+}
+
+.format-screen-flow__shot img {
+  display: block;
+  width: 100%;
+  height: 19rem;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 0.25rem;
+  background: var(--surface);
+}
+
+.format-screen-flow__shot--item img {
+  border-radius: 0;
+  padding: 0.35rem;
+  height: 19rem;
+  box-sizing: border-box;
+}
+
+.format-screen-flow__arrow {
+  flex: 0 0 auto;
+  font-size: 1.7rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--task-accent-deep, var(--text));
+}
+
+@media (max-width: 52rem) {
+  .format-screen-flow {
+    flex-direction: column;
+  }
+
+  .format-screen-flow__shot,
+  .format-screen-flow__shot--solo {
+    flex: 0 0 auto;
+    width: min(100%, 28rem);
+    max-width: 28rem;
+  }
+
+  .format-screen-flow__arrow {
+    transform: rotate(90deg);
+  }
+}
+
 .set-display-matrix {
   display: grid;
   grid-template-columns: minmax(4.5rem, auto) 1fr 1fr;
@@ -2282,6 +2399,32 @@ details.var-group[open] > summary.var-group-heading {
   background: color-mix(in srgb, var(--task-accent, #ec4899) 18%, #fce7f3);
 }
 
+/* Scientific Reasoning kind columns use the orange accent. The shared mix bases are pink. */
+body[data-active-task="scientific-reasoning"] .var-table--full .var-table-kind--recoded {
+  background: color-mix(in srgb, var(--task-scientific-reasoning) 8%, var(--task-scientific-reasoning-bg));
+}
+
+body[data-active-task="scientific-reasoning"] .var-table--full .var-table-kind--created {
+  background: color-mix(in srgb, var(--task-scientific-reasoning) 18%, #ffedd5);
+}
+
+body[data-active-task="scientific-reasoning"] .var-table--full .var-table-kind--recoded .var-table-kind-label {
+  color: color-mix(in srgb, var(--task-scientific-reasoning-deep) 75%, #7c2d12);
+}
+
+/* Same-Different Selection kind columns use the purple accent. The shared mix bases are pink. */
+body[data-active-task="same-different-selection"] .var-table--full .var-table-kind--recoded {
+  background: color-mix(in srgb, var(--task-same-different-selection) 8%, var(--task-same-different-selection-bg));
+}
+
+body[data-active-task="same-different-selection"] .var-table--full .var-table-kind--created {
+  background: color-mix(in srgb, var(--task-same-different-selection) 16%, #ede9fe);
+}
+
+body[data-active-task="same-different-selection"] .var-table--full .var-table-kind--recoded .var-table-kind-label {
+  color: color-mix(in srgb, var(--task-same-different-selection-deep) 75%, #4c1d95);
+}
+
 .var-table--full .var-table-kind--recoded .var-table-kind-label {
   color: color-mix(in srgb, var(--task-accent-deep, #be185d) 70%, #9f1239);
 }
@@ -2290,12 +2433,17 @@ details.var-group[open] > summary.var-group-heading {
   color: var(--task-accent-deep, #be185d);
 }
 
-.var-table--full .var-table-kind--recoded .var-table-kind-diamond {
-  color: color-mix(in srgb, var(--task-accent, #ec4899) 40%, #d6d3d1);
+/* Busy Board keeps the pink mix. Every other task mixes its own accent into white. */
+body[data-active-task]:not([data-active-task="busy-board"]) .var-table--full .var-table-kind--recoded {
+  background: color-mix(in srgb, var(--task-accent) 8%, white);
 }
 
-.var-table--full .var-table-kind--created .var-table-kind-diamond {
-  color: color-mix(in srgb, var(--task-accent, #ec4899) 70%, #be185d);
+body[data-active-task]:not([data-active-task="busy-board"]) .var-table--full .var-table-kind--created {
+  background: color-mix(in srgb, var(--task-accent) 18%, white);
+}
+
+body[data-active-task]:not([data-active-task="busy-board"]) .var-table--full .var-table-kind--recoded .var-table-kind-label {
+  color: var(--task-accent-deep);
 }
 
 .var-table--full thead .var-table-section,
@@ -2317,7 +2465,7 @@ details.var-group[open] > summary.var-group-heading {
   white-space: nowrap;
 }
 
-/* Tall kind column: stretch a repeated label stack to the rowspan height */
+/* Tall kind column: one spaced vertical label centered in the rowspan */
 .var-table--full tbody td.var-table-kind {
   height: 1px;
 }
@@ -2325,11 +2473,11 @@ details.var-group[open] > summary.var-group-heading {
 .var-table--full .var-table-kind-stack {
   display: flex;
   flex-direction: column;
-  justify-content: space-evenly;
+  justify-content: center;
   align-items: center;
   box-sizing: border-box;
   height: 100%;
-  padding: 0.35rem 0;
+  padding: 0.55rem 0;
 }
 
 .var-table--full .var-table-kind-label {
@@ -2339,17 +2487,10 @@ details.var-group[open] > summary.var-group-heading {
   font-family: "Fraunces", Georgia, serif;
   font-size: 0.72rem;
   font-weight: 600;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.42em;
   line-height: 1.15;
   color: color-mix(in srgb, var(--task-accent-deep, #be185d) 78%, #57534e);
   white-space: nowrap;
-}
-
-.var-table--full .var-table-kind-diamond {
-  flex: 0 0 auto;
-  font-size: 0.5rem;
-  line-height: 1;
-  color: color-mix(in srgb, var(--task-accent, #ec4899) 55%, #a8a29e);
 }
 
 .var-table--full .var-table-label {
@@ -2392,7 +2533,57 @@ details.var-group[open] > summary.var-group-heading {
   height: 1.1rem;
 }
 
-.report-body table:not(.var-table) {
+.report-body .item-format-table {
+  width: 88%;
+  margin: 0.75rem auto 1.15rem;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1.5px solid color-mix(in srgb, var(--task-accent, #f97316) 40%, var(--border));
+  border-radius: 0.55rem;
+  overflow: hidden;
+  background: transparent;
+}
+
+.report-body .item-format-table th,
+.report-body .item-format-table td {
+  border-right: 1.5px solid color-mix(in srgb, var(--task-accent, #f97316) 28%, var(--border));
+  border-bottom: 1.5px solid color-mix(in srgb, var(--task-accent, #f97316) 28%, var(--border));
+  vertical-align: middle;
+  padding: 0.65rem 0.85rem;
+  background: transparent;
+}
+
+.report-body .item-format-table th:last-child,
+.report-body .item-format-table td:last-child {
+  border-right: none;
+}
+
+.report-body .item-format-table tr:last-child th,
+.report-body .item-format-table tr:last-child td {
+  border-bottom: none;
+}
+
+.report-body .item-format-table .item-format-name {
+  width: 9.5rem;
+  max-width: 9.5rem;
+  text-align: center;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--task-accent-deep, var(--text));
+}
+
+.report-body .item-format-table .item-format-def {
+  width: auto;
+  min-width: 0;
+  text-align: left;
+  font-size: 1.02rem;
+  line-height: 1.55;
+  color: var(--text);
+}
+
+.report-body table:not(.var-table):not(.item-format-table) {
   width: 90%;
   margin: 0.35rem auto 0.85rem;
   border-collapse: separate;
@@ -2404,25 +2595,25 @@ details.var-group[open] > summary.var-group-heading {
   overflow: hidden;
 }
 
-.report-body table:not(.var-table) th,
-.report-body table:not(.var-table) td {
+.report-body table:not(.var-table):not(.item-format-table) th,
+.report-body table:not(.var-table):not(.item-format-table) td {
   padding: 0.65rem 0.85rem;
   vertical-align: middle;
   border-right: 1.5px solid var(--task-accent, var(--border));
   border-bottom: 1.5px solid var(--task-accent, var(--border));
 }
 
-.report-body table:not(.var-table) th:last-child,
-.report-body table:not(.var-table) td:last-child {
+.report-body table:not(.var-table):not(.item-format-table) th:last-child,
+.report-body table:not(.var-table):not(.item-format-table) td:last-child {
   border-right: none;
 }
 
-.report-body table:not(.var-table) tr:last-child th,
-.report-body table:not(.var-table) tr:last-child td {
+.report-body table:not(.var-table):not(.item-format-table) tr:last-child th,
+.report-body table:not(.var-table):not(.item-format-table) tr:last-child td {
   border-bottom: none;
 }
 
-.report-body table:not(.var-table) th {
+.report-body table:not(.var-table):not(.item-format-table) th {
   font-family: "Fraunces", Georgia, serif;
   font-size: 0.95rem;
   font-weight: 600;
@@ -2430,24 +2621,24 @@ details.var-group[open] > summary.var-group-heading {
   background: color-mix(in srgb, var(--task-accent) 8%, var(--surface));
 }
 
-.report-body table:not(.var-table) th:first-child,
-.report-body table:not(.var-table) td:first-child {
+.report-body table:not(.var-table):not(.item-format-table) th:first-child,
+.report-body table:not(.var-table):not(.item-format-table) td:first-child {
   width: 22%;
   white-space: normal;
 }
 
-.report-body table:not(.var-table) td:first-child .tt {
+.report-body table:not(.var-table):not(.item-format-table) td:first-child .tt {
   display: inline-block;
   margin: 0.12rem 0;
 }
 
-.report-body table:not(.var-table) th:nth-child(2),
-.report-body table:not(.var-table) td:nth-child(2) {
+.report-body table:not(.var-table):not(.item-format-table) th:nth-child(2),
+.report-body table:not(.var-table):not(.item-format-table) td:nth-child(2) {
   width: 48%;
 }
 
-.report-body table:not(.var-table) th:last-child,
-.report-body table:not(.var-table) td:last-child {
+.report-body table:not(.var-table):not(.item-format-table) th:last-child,
+.report-body table:not(.var-table):not(.item-format-table) td:last-child {
   width: 30%;
 }
 

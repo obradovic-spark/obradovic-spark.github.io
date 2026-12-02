@@ -18,8 +18,13 @@ Requires includes_dir: "." in _config.yml.
 {% assign path_ages = '_content/' | append: task | append: '/ages.md' %}
 {% assign path_languages = '_content/' | append: task | append: '/languages.md' %}
 {% assign path_publications = '_content/' | append: task | append: '/publications.md' %}
-{% assign path_variables_intro = '_content/shared-text/variables-1.md' %}
-{% assign path_processed_intro = '_content/shared-text/processed-1.md' %}
+{% if task == "busy-board" %}
+  {% assign path_variables_intro = '_content/shared-text/variables-1.md' %}
+  {% assign path_processed_intro = '_content/shared-text/processed-1.md' %}
+{% else %}
+  {% assign path_variables_intro = '_content/' | append: task | append: '/variables-1.md' %}
+  {% assign path_processed_intro = '_content/' | append: task | append: '/processed-1.md' %}
+{% endif %}
 
 {% capture task_description %}{% include {{ path_task_description }} %}{% endcapture %}
 {% capture task_description2 %}{% include {{ path_task_description2 }} %}{% endcapture %}

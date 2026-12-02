@@ -166,10 +166,12 @@
     </div>
   </section>
 
+  {% if include.task == 'busy-board' %}
   <section class="report-block" id="publications" data-section="publications">
     <h2 class="report-heading">Publications</h2>
     <div class="report-body">
       {% include _includes/helpers/tagged-markdown.html text=include.publications %}
     </div>
   </section>
+  {% endif %}
 </article>
