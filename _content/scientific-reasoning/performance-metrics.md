@@ -1,1 +1,10 @@
-- Performance metrics derived from this task
+Each item is scored <tt>1</tt> or <tt>0</tt>, and each scored item keeps a <hi>response time</hi>. The rule and the clock depend on the item type. An unanswered item stays missing.
+
+- <b>Four-choice:</b> <tt>sr_acc</tt> is <tt>1</tt> when the clicked picture sits in the keyed place (<tt>far_left</tt>, <tt>middle_left</tt>, <tt>middle_right</tt>, or <tt>far_right</tt>), and <tt>0</tt> when it sits in another place. The response time is <tt>scir_afc_rt</tt>, saved as <tt>b4_q3_rt</tt> for item <tt>B4-Q3</tt> and the same way for the other items. It is the last click, counted from when the pictures become clickable, after the option audio. A replay adds the time of that replay to the click.
+- <b>One plant in the scene:</b> <tt>sr_acc</tt> is <tt>1</tt> when the plant at the click matches the keyed plant, and <tt>0</tt> when it does not. The response time is <tt>scir_submit_rt</tt> (older files store it as <tt>scir_trial_rt</tt>), saved as the item's <tt>_rt</tt> column. It is the submit-arrow press, in seconds since that screen started. The plant taps themselves are stored in <tt>scir_selection_rt</tt> and <tt>scir_selection_4_rt</tt>.
+- <b>Select-all:</b> <tt>sr_acc</tt> is <tt>1</tt> only when every target is still on and no distractor is still on. A second tap turns an object off, so an object counts as on when its name appears an odd number of times. The response time is the same submit-arrow press, <tt>scir_submit_rt</tt>, saved as the item's <tt>_rt</tt> column.
+
+The session also keeps <hi>time on the screens</hi> and <hi>how the child left</hi>.
+
+- <b>Time on the task:</b> <tt>total_time</tt> is the span from the first timed start to the last timed end, including intro screens. <tt>total_rt</tt> sums time on item screens only, and <tt>b1_rt</tt> through <tt>b6_rt</tt> are that sum within each block. These measure how long the screens were up. The click and submit times are the item <tt>_rt</tt> columns above.
+- <b>How the child left:</b> Whether End game or End session closed the asterisk menu, which screen that press was on, and how many asterisk, End game, and End session taps were recorded.

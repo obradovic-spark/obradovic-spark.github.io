@@ -1,2 +1,4 @@
-- Curiosity
-- Exploration
+- Scientific reasoning
+    - Using evidence
+    - Variable control
+    - Interpreting tables
