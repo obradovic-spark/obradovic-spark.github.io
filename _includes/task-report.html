@@ -142,7 +142,6 @@
     </div>
 
     <div class="info-section-links">
-      {% if include.task == "busy-board" %}
       <details class="io-map-panel pipeline-panel">
         <summary class="pipeline-link-btn" id="data-processing-pipeline-title">
           <span class="pipeline-link-btn-line">Data processing</span>
@@ -151,18 +150,10 @@
           <span class="io-map-hint io-map-hint--hide">(Click to hide)</span>
         </summary>
         <div class="pipeline-panel-body" aria-labelledby="data-processing-pipeline-title">
-          {% include _content/busy-board/data-processing-pipeline.md %}
+          {% assign pipeline_path = '_content/' | append: include.task | append: '/data-processing-pipeline.md' %}
+          {% include {{ pipeline_path }} %}
         </div>
       </details>
-      {% else %}
-      <a class="pipeline-link-btn"
-         href="{{ '/coming-soon/' | relative_url }}"
-         target="_blank"
-         rel="noopener noreferrer">
-        <span class="pipeline-link-btn-line">Data processing</span>
-        <span class="pipeline-link-btn-line">pipeline</span>
-      </a>
-      {% endif %}
     </div>
   </section>
 
