@@ -1,2 +1,3 @@
-- Curiosity
-- Exploration
+- Executive functions
+    - Cognitive flexibility
+    - Working memory
