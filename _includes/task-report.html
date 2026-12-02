@@ -142,6 +142,20 @@
     </div>
 
     <div class="info-section-links">
+      {% assign pipeline_body = include.data_processing_pipeline | strip %}
+      {% if pipeline_body != "" %}
+      <details class="io-map-panel pipeline-panel">
+        <summary class="pipeline-link-btn" id="data-processing-pipeline-title">
+          <span class="pipeline-link-btn-line">Data processing</span>
+          <span class="pipeline-link-btn-line">pipeline</span>
+          <span class="io-map-hint io-map-hint--show">(Click here to display)</span>
+          <span class="io-map-hint io-map-hint--hide">(Click to hide)</span>
+        </summary>
+        <div class="pipeline-panel-body" aria-labelledby="data-processing-pipeline-title">
+          {% include _includes/helpers/tagged-markdown.html text=include.data_processing_pipeline %}
+        </div>
+      </details>
+      {% else %}
       <a class="pipeline-link-btn"
          href="{{ '/coming-soon/' | relative_url }}"
          target="_blank"
@@ -149,6 +163,7 @@
         <span class="pipeline-link-btn-line">Data processing</span>
         <span class="pipeline-link-btn-line">pipeline</span>
       </a>
+      {% endif %}
     </div>
   </section>
 

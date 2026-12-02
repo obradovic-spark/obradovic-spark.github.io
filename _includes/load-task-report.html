@@ -18,6 +18,7 @@ Requires includes_dir: "." in _config.yml.
 {% assign path_ages = '_content/' | append: task | append: '/ages.md' %}
 {% assign path_languages = '_content/' | append: task | append: '/languages.md' %}
 {% assign path_publications = '_content/' | append: task | append: '/publications.md' %}
+{% assign path_data_processing_pipeline = '_content/' | append: task | append: '/data-processing-pipeline.md' %}
 {% if task == "busy-board" %}
   {% assign path_variables_intro = '_content/shared-text/variables-1.md' %}
   {% assign path_processed_intro = '_content/shared-text/processed-1.md' %}
@@ -42,6 +43,10 @@ Requires includes_dir: "." in _config.yml.
 {% capture publications %}{% include {{ path_publications }} %}{% endcapture %}
 {% capture variables_intro %}{% include {{ path_variables_intro }} %}{% endcapture %}
 {% capture processed_intro %}{% include {{ path_processed_intro }} %}{% endcapture %}
+{% capture data_processing_pipeline %}{% endcapture %}
+{% if task == "busy-board" %}
+  {% capture data_processing_pipeline %}{% include {{ path_data_processing_pipeline }} %}{% endcapture %}
+{% endif %}
 
 {% include _includes/task-report.html
    task=task
@@ -60,4 +65,5 @@ Requires includes_dir: "." in _config.yml.
    performance_metrics=performance_metrics
    ages=ages
    languages=languages
-   publications=publications %}
+   publications=publications
+   data_processing_pipeline=data_processing_pipeline %}

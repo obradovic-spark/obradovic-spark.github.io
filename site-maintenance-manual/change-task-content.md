@@ -14,6 +14,7 @@ Examples:
 - `_content/busy-board/subcomponent-measured.md` — bullet list shown under **Target construct** at the end of **Task coverage**
 - `_content/busy-board/variables-stored-short.md` — variables inventory under **Variables stored** (category dropdowns)
 - `_content/busy-board/processed-data-short.md` — processed inventory under **Processed data** (category dropdowns with full `var-table--full` lists)
+- `_content/busy-board/data-processing-pipeline.md` — dropdown body for **Data processing pipeline** (three-stage function overview)
 - `_content/busy-board/variables-recorded-full.md` — legacy full variables page at `/<task>/variables/` (optional)
 - `_content/busy-board/performance-metrics.md`
 - `_content/busy-board/ages.md`
@@ -41,7 +42,7 @@ Under **Variables stored** and **Processed data**:
 
 After **Performance metrics**:
 
-- **Data processing pipeline** still opens `/coming-soon/` until a real destination exists
+- **Data processing pipeline** opens an in-page dropdown when `data-processing-pipeline.md` exists for the task (Busy Board); other tasks still open `/coming-soon/`
 
 ## Task trailer video link
 
