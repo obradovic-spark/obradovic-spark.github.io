@@ -1,1 +1,1 @@
-3 to 10 years old
+3 to 8 years old (Pre-K to Grade 3)

@@ -19,13 +19,9 @@
       </thead>
       <tbody>
       <tr class="var-table-section-start">
-        <td class="var-table-section" rowspan="15"><span class="var-table-section-label">Exploration stream</span></td>
-        <td class="var-table-kind var-table-kind--recoded" rowspan="5">
+        <td class="var-table-section" rowspan="12"><span class="var-table-section-label">Exploration stream</span></td>
+        <td class="var-table-kind var-table-kind--recoded" rowspan="4">
           <div class="var-table-kind-stack" aria-label="Variables recoded">
-            <span class="var-table-kind-label">Variables recoded</span>
-            <span class="var-table-kind-diamond" aria-hidden="true">◆</span>
-            <span class="var-table-kind-label">Variables recoded</span>
-            <span class="var-table-kind-diamond" aria-hidden="true">◆</span>
             <span class="var-table-kind-label">Variables recoded</span>
           </div>
         </td>
@@ -112,11 +108,6 @@
         <td class="var-table-def">Carried from <tt>bb_ex_click_output_new_state</tt>.</td>
       </tr>
       -->
-      <tr>
-        <td class="var-table-label">Clean outcome after a press</td>
-        <td class="var-table-from"><tt>outcome</tt></td>
-        <td class="var-table-def">Clean label from outcome map (e.g. <tt>juice_purple</tt>); <tt>Blank</tt> for null inputs.</td>
-      </tr>
       <!--
       <tr>
         <td class="var-table-label">Press time</td>
@@ -130,30 +121,19 @@
       </tr>
       -->
       <tr class="var-table-kind-start">
-        <td class="var-table-kind var-table-kind--created" rowspan="10">
+        <td class="var-table-kind var-table-kind--created" rowspan="8">
           <div class="var-table-kind-stack" aria-label="Variables created">
-            <span class="var-table-kind-label">Variables created</span>
-            <span class="var-table-kind-diamond" aria-hidden="true">◆</span>
-            <span class="var-table-kind-label">Variables created</span>
-            <span class="var-table-kind-diamond" aria-hidden="true">◆</span>
-            <span class="var-table-kind-label">Variables created</span>
-            <span class="var-table-kind-diamond" aria-hidden="true">◆</span>
             <span class="var-table-kind-label">Variables created</span>
           </div>
         </td>
+        <td class="var-table-label">Clean outcome after a press</td>
+        <td class="var-table-from"><tt>outcome</tt></td>
+        <td class="var-table-def">Clean label from outcome map (e.g. <tt>juice_purple</tt>); <tt>Blank</tt> for null inputs.</td>
+      </tr>
+      <tr>
         <td class="var-table-label">Time since previous press</td>
         <td class="var-table-from"><tt>bb_rt</tt></td>
         <td class="var-table-def">Computed from successive <tt>bb_ex_click_time</tt> values.</td>
-      </tr>
-      <tr>
-        <td class="var-table-label">Total play time</td>
-        <td class="var-table-from"><tt>bb_total_playtime</tt></td>
-        <td class="var-table-def">Max of <tt>bb_ex_click_time</tt>, capped at the limit when needed; stamped on the explore table.</td>
-      </tr>
-      <tr>
-        <td class="var-table-label">Played past limit</td>
-        <td class="var-table-from"><tt>bb_play_past_limit</tt></td>
-        <td class="var-table-def"><tt>TRUE</tt> when exploration ran past the 6-minute rule + grace.</td>
       </tr>
       <!--
       <tr>
@@ -207,11 +187,6 @@
       </tr>
       -->
       <tr>
-        <td class="var-table-label">Questions answered</td>
-        <td class="var-table-from"><tt>bb_n_questions</tt></td>
-        <td class="var-table-def">Count of answered KT items; stamped on the explore table.</td>
-      </tr>
-      <tr>
         <td class="var-table-label">Stay on same object</td>
         <td class="var-table-from"><tt>stay</tt></td>
         <td class="var-table-def">1 if same object as previous press.</td>
@@ -254,6 +229,7 @@
       <thead>
         <tr>
           <th class="var-table-section" scope="col"><span class="sr-only">Section</span></th>
+          <th class="var-table-kind" scope="col"><span class="sr-only">Kind</span></th>
           <th class="var-table-label" scope="col"></th>
           <th class="var-table-from" scope="col">Name in data file</th>
           <th class="var-table-def" scope="col">Description</th>
@@ -262,6 +238,11 @@
       <tbody>
       <tr class="var-table-section-start">
         <td class="var-table-section" rowspan="8"><span class="var-table-section-label">Knowledge-test stream</span></td>
+        <td class="var-table-kind var-table-kind--recoded" rowspan="4">
+          <div class="var-table-kind-stack" aria-label="Variables recoded">
+            <span class="var-table-kind-label">Variables recoded</span>
+          </div>
+        </td>
         <td class="var-table-label">Item number (unified)</td>
         <td class="var-table-from"><tt>bb_kt_qnum</tt></td>
         <td class="var-table-def">Merged from <tt>bb_kt1_question_num</tt>, <tt>bb_kt2_question_num</tt>, and fixed item 10.</td>
@@ -270,11 +251,6 @@
         <td class="var-table-label">Item text (unified)</td>
         <td class="var-table-from"><tt>bb_kt_qtext</tt></td>
         <td class="var-table-def">Merged from <tt>bb_kt1_question_text</tt> / <tt>bb_kt2_question_text</tt>, then trimmed.</td>
-      </tr>
-      <tr>
-        <td class="var-table-label">Item correct answer (key)</td>
-        <td class="var-table-from"><tt>correct_answer</tt></td>
-        <td class="var-table-def">Answer key for each item, according to the Busy board form (A or B).</td>
       </tr>
       <tr>
         <td class="var-table-label">Response recorded (unified)</td>
@@ -286,6 +262,16 @@
         <td class="var-table-from"><tt>bb_kt_rt</tt></td>
         <td class="var-table-def">Merged from <tt>bb_kt1_click_time</tt>, <tt>bb_kt2_click_time</tt>, and <tt>rt</tt>.</td>
       </tr>
+      <tr class="var-table-kind-start">
+        <td class="var-table-kind var-table-kind--created" rowspan="4">
+          <div class="var-table-kind-stack" aria-label="Variables created">
+            <span class="var-table-kind-label">Variables created</span>
+          </div>
+        </td>
+        <td class="var-table-label">Item correct answer (key)</td>
+        <td class="var-table-from"><tt>correct_answer</tt></td>
+        <td class="var-table-def">Answer key for each item, according to the Busy board form (A or B).</td>
+      </tr>
       <tr>
         <td class="var-table-label">Accuracy score</td>
         <td class="var-table-from"><tt>bb_kt_correct</tt></td>
@@ -295,6 +281,11 @@
         <td class="var-table-label">Item-level accuracy</td>
         <td class="var-table-from"><tt>bb_kt_1</tt>, <tt>bb_kt_2</tt>, <tt>bb_kt_3</tt>, <tt>bb_kt_4</tt>, <tt>bb_kt_5</tt>, <tt>bb_kt_6</tt>, <tt>bb_kt_7</tt>, <tt>bb_kt_8</tt>, <tt>bb_kt_9</tt>, <tt>bb_kt_10</tt></td>
         <td class="var-table-def">Wide reshape of <tt>bb_kt_correct</tt>.</td>
+      </tr>
+      <tr>
+        <td class="var-table-label">Questions answered</td>
+        <td class="var-table-from"><tt>bb_n_questions</tt></td>
+        <td class="var-table-def">Count of answered KT items.</td>
       </tr>
       </tbody>
     </table>
@@ -314,6 +305,7 @@
       <thead>
         <tr>
           <th class="var-table-section" scope="col"><span class="sr-only">Section</span></th>
+          <th class="var-table-kind" scope="col"><span class="sr-only">Kind</span></th>
           <th class="var-table-label" scope="col"></th>
           <th class="var-table-from" scope="col">Name in data file</th>
           <th class="var-table-def" scope="col">Description</th>
@@ -322,6 +314,11 @@
       <tbody>
       <tr class="var-table-section-start">
         <td class="var-table-section" rowspan="12"><span class="var-table-section-label">Session-level exit and duration</span></td>
+        <td class="var-table-kind var-table-kind--recoded" rowspan="3">
+          <div class="var-table-kind-stack" aria-label="Variables recoded">
+            <span class="var-table-kind-label">Variables recoded</span>
+          </div>
+        </td>
         <td class="var-table-label">Object pressed</td>
         <td class="var-table-from"><tt>bb_ex_click_object</tt></td>
         <td class="var-table-def">X-menu labels rewritten:
@@ -343,7 +340,12 @@
         <td class="var-table-from"><tt>bb_totalPlayTime</tt></td>
         <td class="var-table-def">Total exploration play time in seconds (from <tt>bb_total_playtime</tt>).</td>
       </tr>
-      <tr>
+      <tr class="var-table-kind-start">
+        <td class="var-table-kind var-table-kind--created" rowspan="9">
+          <div class="var-table-kind-stack" aria-label="Variables created">
+            <span class="var-table-kind-label">Variables created</span>
+          </div>
+        </td>
         <td class="var-table-label">Total play time (minutes)</td>
         <td class="var-table-from"><tt>bb_play_min</tt></td>
         <td class="var-table-def"><tt>bb_totalPlayTime</tt> / 60.</td>
