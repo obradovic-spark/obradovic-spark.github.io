@@ -1,175 +1,106 @@
-<details class="io-map-panel">
-  <summary class="report-subheading io-map-heading" id="task-flow-title">
-    <span class="io-map-mark" aria-hidden="true"></span>
-    <span class="io-map-heading-text">Task flow</span>
-    <span class="io-map-hint io-map-hint--show">(Click here to display)</span>
-    <span class="io-map-hint io-map-hint--hide">(Click to hide)</span>
-  </summary>
-  <section class="task-flow" aria-labelledby="task-flow-title">
-    <div class="task-flow-table" role="table" aria-label="Same-different selection task stages">
-      <div class="task-flow-row task-flow-row--knowledge" role="row">
-        <div class="task-flow-label" role="rowheader">
-          <span class="task-flow-stage">Stage 1:</span>
-          <span class="task-flow-name">Knowledge test</span>
-        </div>
-        <div class="task-flow-body" role="cell">
-          <div class="task-flow-text">
-            <div class="task-flow-copy">
-              <p>Across <u>9 trials</u>, children are presented with <strong>distinct sets of 3-cards</strong> that vary across three dimensions:</p>
-              <ul>
-                <li><strong>Color:</strong> Yellow, Red, Blue.</li>
-                <li><strong>Shape:</strong> Circle, Square, Triangle.</li>
-                <li><strong>Size:</strong> Small, Medium, Big.</li>
-              </ul>
-              <p>On each trial, children have to click on the card that matches a description. For each trial, children are given two attempts (i.e., the trial repeats once if they answer wrong the first time).</p>
-            </div>
-            <div class="task-flow-measure">
-              <p class="task-flow-measure-title">What we measure:</p>                      
-              <ul class="task-flow-kept">
-                <li>Children's ability to tell/identify the distinctive feature variations present in a set of cards.</li>
-              </ul>              
-              <p class="task-flow-more">See more on the <hi><i><b><a href="#task-data-and-metrics">Task data and metrics</a></b></i></hi> section.</p>
-            </div>
-          </div>
-          <figure class="task-flow-shot">
-            <img src="{{ '/assets/images/sds/screen_KT1.png' | relative_url }}" alt="Same-different selection knowledge test stage 1 screenshot">
-          </figure>
-        </div>
+<section class="task-flow" aria-label="Task flow">
+  <div class="task-flow-table" role="table" aria-label="Same-Different Selection task stages">
+    <div class="task-flow-row task-flow-row--knowledge" role="row">
+      <div class="task-flow-label" role="rowheader">
+        <span class="task-flow-stage">Block 1:</span>
+        <span class="task-flow-name">Knowledge test 1</span>
+        <span class="task-flow-detail">9 items · three pictures · up to two tries</span>
       </div>
-      <div class="task-flow-row task-flow-row--matching" role="row">
-        <div class="task-flow-label" role="rowheader">
-          <span class="task-flow-stage">Stage 2:</span>
-          <span class="task-flow-name">Matching block</span>
-          <span class="task-flow-detail">Block 1 - Practice</span>
-        </div>
-        <div class="task-flow-body" role="cell">
-          <div class="task-flow-text">
-            <div class="task-flow-copy">
-              <p>Description to be added.</p>
-            </div>
-            <div class="task-flow-measure">
-              <p class="task-flow-measure-title">What we measure</p>
-              <ul class="task-flow-kept">
-                <li>Children's understanding of the matching task.</li>
-              </ul>
-              <p class="task-flow-more">See more on the <hi><i><b><a href="#task-data-and-metrics">Task data and metrics</a></b></i></hi> section.</p>
-            </div>
+      <div class="task-flow-body" role="cell">
+        <div class="task-flow-text">
+          <div class="task-flow-copy">
+            <p>The prompt names one feature, such as a color, a shape, or a size. Three pictures sit in a row. The child touches the one the prompt names. A wrong first try is followed by a second try on the same item.</p>
           </div>
-          <figure class="task-flow-shot">
-            <img src="{{ '/assets/images/sds/screen_Practice.png' | relative_url }}" alt="Same-different selection matching practice block screenshot">
-          </figure>
         </div>
-      </div>
-      <div class="task-flow-row task-flow-row--matching" role="row">
-        <div class="task-flow-label" role="rowheader">
-          <span class="task-flow-stage">Stage 3:</span>
-          <span class="task-flow-name">Matching block</span>
-          <span class="task-flow-detail">Block 2 - 3-cards / 2-matches</span>
-        </div>
-        <div class="task-flow-body" role="cell">
-          <div class="task-flow-text">
-            <div class="task-flow-copy">
-              <p>Description to be added.</p>
-            </div>
-            <div class="task-flow-measure">
-              <p class="task-flow-measure-title">What we measure</p>
-              <ul class="task-flow-kept">
-                <li>Childrens' two pair-selections per trial.</li>
-                <li>Cognitive flexibility: Do children match figures across different dimensions?</li>
-                <li>Working memory: Do children repeat old selections?</li>
-              </ul>
-              <p class="task-flow-more">See more on the <hi><i><b><a href="#task-data-and-metrics">Task data and metrics</a></b></i></hi> section.</p>
-            </div>
-          </div>
-          <figure class="task-flow-shot">
-            <img src="{{ '/assets/images/sds/screen_B2.png' | relative_url }}" alt="Same-different selection matching block 2 screenshot">
-          </figure>
-        </div>
-      </div>
-      <div class="task-flow-row task-flow-row--knowledge" role="row">
-        <div class="task-flow-label" role="rowheader">
-          <span class="task-flow-stage">Stage 4:</span>
-          <span class="task-flow-name">Knowledge test</span>
-          <span class="task-flow-detail">Introducing two dimensions</span>
-        </div>
-        <div class="task-flow-body" role="cell">
-          <div class="task-flow-text">
-            <div class="task-flow-copy">
-              <p>Across <u>10 trials</u>, children are presented with <strong>distinct sets of 4-cards</strong> and asked to select the one that matches a description. This second knowledge test introduces <strong>two new dimensions</strong> with <strong>four-levels</strong> per dimension.</p>
-              <ul>
-                <li><strong>Color:</strong> Green color is introduced.</li>
-                <li><strong>Shape:</strong> Star shape is introduced.</li>
-                <li><strong>Background (NEW):</strong> White, Gray, Black, Striped.</li>
-                <li><strong>Quantity (NEW):</strong> One, Two, Three, Four.</li>
-                <li><s><strong>Size:</strong> Small, Medium, Big.</s> (Discarded)</li>
-              </ul>
-              <p>Once again, children are given two attempts per trial (i.e., the trial repeats once if they answer wrong the first time).</p>
-            </div>
-            <div class="task-flow-measure">
-              <p class="task-flow-measure-title">What we measure</p>
-              <ul class="task-flow-kept">
-                <li>To be added.</li>
-              </ul>
-              <p class="task-flow-more">See more on the <hi><i><b><a href="#task-data-and-metrics">Task data and metrics</a></b></i></hi> section.</p>
-            </div>
-          </div>
-          <figure class="task-flow-shot">
-            <img src="{{ '/assets/images/sds/screen_KT2.png' | relative_url }}" alt="Same-different selection knowledge test stage 4 screenshot">
-          </figure>
-        </div>
-      </div>
-      <div class="task-flow-row task-flow-row--matching" role="row">
-        <div class="task-flow-label" role="rowheader">
-          <span class="task-flow-stage">Stage 5:</span>
-          <span class="task-flow-name">Matching block</span>
-          <span class="task-flow-detail">Block 3 - 4-cards / 3-matches</span>
-        </div>
-        <div class="task-flow-body" role="cell">
-          <div class="task-flow-text">
-            <div class="task-flow-copy">
-              <p>Description to be added.</p>
-            </div>
-            <div class="task-flow-measure">
-              <p class="task-flow-measure-title">What we measure</p>
-              <ul class="task-flow-kept">
-                <li>Childrens' three pair-selections per trial.</li>
-                <li>Cognitive flexibility: Do children match figures across different dimensions?</li>
-                <li>Working memory: Do children repeat old selections?</li>
-              </ul>
-              <p class="task-flow-more">See more on the <hi><i><b><a href="#task-data-and-metrics">Task data and metrics</a></b></i></hi> section.</p>
-            </div>
-          </div>
-          <figure class="task-flow-shot">
-            <img src="{{ '/assets/images/sds/screen_B3.png' | relative_url }}" alt="Same-different selection matching block 3 screenshot">
-          </figure>
-        </div>
-      </div>
-      <div class="task-flow-row task-flow-row--matching" role="row">
-        <div class="task-flow-label" role="rowheader">
-          <span class="task-flow-stage">Stage 6:</span>
-          <span class="task-flow-name">Matching block</span>
-          <span class="task-flow-detail">Block 4 - 5-cards / 4-matches</span>
-        </div>
-        <div class="task-flow-body" role="cell">
-          <div class="task-flow-text">
-            <div class="task-flow-copy">
-              <p>Description to be added.</p>
-            </div>
-            <div class="task-flow-measure">
-              <p class="task-flow-measure-title">What we measure</p>
-              <ul class="task-flow-kept">
-                <li>Childrens' four pair-selections per trial.</li>
-                <li>Cognitive flexibility: Do children match figures across different dimensions?</li>
-                <li>Working memory: Do children repeat old selections?</li>
-              </ul>
-              <p class="task-flow-more">See more on the <hi><i><b><a href="#task-data-and-metrics">Task data and metrics</a></b></i></hi> section.</p>
-            </div>
-          </div>
-          <figure class="task-flow-shot">
-            <img src="{{ '/assets/images/sds/screen_B4.png' | relative_url }}" alt="Same-different selection matching block 4 screenshot">
-          </figure>
-        </div>
+        <figure class="task-flow-shot task-flow-shot--pending">
+          <span class="task-flow-shot-placeholder">Screenshot coming soon</span>
+        </figure>
       </div>
     </div>
-  </section>
-</details>
+    <div class="task-flow-row task-flow-row--matching" role="row">
+      <div class="task-flow-label" role="rowheader">
+        <span class="task-flow-stage">Block 2:</span>
+        <span class="task-flow-name">Practice</span>
+        <span class="task-flow-detail">2 trials · 2 matches each · with feedback</span>
+      </div>
+      <div class="task-flow-body" role="cell">
+        <div class="task-flow-text">
+          <div class="task-flow-copy">
+            <p>Four cards. The child lights two that share a feature. A second touch turns a card off. The pair is kept when both cards stay lit. The task marks an accepted pair.</p>
+          </div>
+        </div>
+        <figure class="task-flow-shot task-flow-shot--pending">
+          <span class="task-flow-shot-placeholder">Screenshot coming soon</span>
+        </figure>
+      </div>
+    </div>
+    <div class="task-flow-row task-flow-row--matching" role="row">
+      <div class="task-flow-label" role="rowheader">
+        <span class="task-flow-stage">Block 3:</span>
+        <span class="task-flow-name">3-card block</span>
+        <span class="task-flow-detail">6 trials · 2 matches each · no feedback</span>
+      </div>
+      <div class="task-flow-body" role="cell">
+        <div class="task-flow-text">
+          <div class="task-flow-copy">
+            <p>Three cards, no backgrounds. Each trial asks for two matches. The shared feature is size, color, or shape. There is no feedback on accepted pairs.</p>
+          </div>
+        </div>
+        <figure class="task-flow-shot task-flow-shot--pending">
+          <span class="task-flow-shot-placeholder">Screenshot coming soon</span>
+        </figure>
+      </div>
+    </div>
+    <div class="task-flow-row task-flow-row--knowledge" role="row">
+      <div class="task-flow-label" role="rowheader">
+        <span class="task-flow-stage">Block 4:</span>
+        <span class="task-flow-name">Knowledge test 2</span>
+        <span class="task-flow-detail">10 items · four cards</span>
+      </div>
+      <div class="task-flow-body" role="cell">
+        <div class="task-flow-text">
+          <div class="task-flow-copy">
+            <p>Four cards. The prompt can name the figure on the card, including how many shapes it shows, or the background of the card.</p>
+          </div>
+        </div>
+        <figure class="task-flow-shot task-flow-shot--pending">
+          <span class="task-flow-shot-placeholder">Screenshot coming soon</span>
+        </figure>
+      </div>
+    </div>
+    <div class="task-flow-row task-flow-row--matching" role="row">
+      <div class="task-flow-label" role="rowheader">
+        <span class="task-flow-stage">Block 5:</span>
+        <span class="task-flow-name">4-card block</span>
+        <span class="task-flow-detail">6 trials · 3 matches each · 18 matches</span>
+      </div>
+      <div class="task-flow-body" role="cell">
+        <div class="task-flow-text">
+          <div class="task-flow-copy">
+            <p>Four cards. A finished block is 18 accepted matches. The shared feature can be quantity, color, shape, or the card background. No feedback. A mean of at least 0.66 on those matches is the gate into the 5-card block.</p>
+          </div>
+        </div>
+        <figure class="task-flow-shot task-flow-shot--pending">
+          <span class="task-flow-shot-placeholder">Screenshot coming soon</span>
+        </figure>
+      </div>
+    </div>
+    <div class="task-flow-row task-flow-row--matching" role="row">
+      <div class="task-flow-label" role="rowheader">
+        <span class="task-flow-stage">Block 6:</span>
+        <span class="task-flow-name">5-card block</span>
+        <span class="task-flow-detail">3 trials · 4 matches each</span>
+      </div>
+      <div class="task-flow-body" role="cell">
+        <div class="task-flow-text">
+          <div class="task-flow-copy">
+            <p>Five cards. Each trial asks for four matches. A child reaches this block after a finished 4-card block whose accepted pairs average at least 0.66.</p>
+          </div>
+        </div>
+        <figure class="task-flow-shot task-flow-shot--pending">
+          <span class="task-flow-shot-placeholder">Screenshot coming soon</span>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
