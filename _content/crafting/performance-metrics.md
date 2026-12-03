@@ -1,4 +1,4 @@
-Creations become <hi>counts of unique objects and repeats</hi>. A session closed from the asterisk menu is left out of the trial table these counts use.
+Creations become <hi>counts of unique objects and repeats</hi>. <!-- A session closed from the asterisk menu is left out of the trial table these counts use. -->
 
 Metrics derived from the stored and processed variables include:
 

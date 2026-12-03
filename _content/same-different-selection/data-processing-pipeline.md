@@ -13,7 +13,7 @@
     <ul class="pipeline-stage-list">
       <li><tt>sds_extract_kt</tt>: knowledge-test items, with the prompt, the card touched, and the attempt</li>
       <li><tt>sds_extract_blocks</tt>: one row per pair on practice and on the 3-card, 4-card, and 5-card blocks</li>
-      <li><tt>sds_quit_presses</tt>: asterisk and speaker presses, with the stage they occurred on</li>
+      <li><tt>sds_quit_presses</tt>: <!-- asterisk and --> speaker presses, with the stage they occurred on</li>
       <li><tt>sds_keep_one_file</tt>: chooses one session per child when several files exist</li>
     </ul>
   </section>

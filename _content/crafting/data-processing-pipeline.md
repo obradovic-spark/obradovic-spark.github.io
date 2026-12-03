@@ -11,7 +11,7 @@
   <section class="pipeline-stage" role="listitem">
     <h4 class="pipeline-stage-title">Extract information</h4>
     <ul class="pipeline-stage-list">
-      <li><tt>cr_restructure_trial</tt>: puts the two picks of a trial on one row. A session closed from the asterisk menu is left out</li>
+      <li><tt>cr_restructure_trial</tt>: puts the two picks of a trial on one row <!-- . A session closed from the asterisk menu is left out --></li>
     </ul>
   </section>
 

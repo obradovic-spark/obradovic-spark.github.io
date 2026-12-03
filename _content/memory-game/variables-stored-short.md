@@ -66,8 +66,8 @@
       <tbody>
         <tr>
           <td class="var-table-label">Quit</td>
-          <td class="var-table-from"><tt>wm_asterisk</tt>, <tt>quit_mouse*.clicked_name</tt></td>
-          <td class="var-table-def">Asterisk and quit-button presses. Their times are collapsed into one column.</td>
+          <td class="var-table-from"><!-- <tt>wm_asterisk</tt>, --> <tt>quit_mouse*.clicked_name</tt></td>
+          <td class="var-table-def"><!-- Asterisk and --> Quit-button presses. Their times are collapsed into one column.</td>
         </tr>
         <tr>
           <td class="var-table-label">Confirm screen</td>

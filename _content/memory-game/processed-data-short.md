@@ -27,7 +27,7 @@
         </td>
         <td class="var-table-label">Square name</td>
         <td class="var-table-from"><tt>wm_response</tt></td>
-        <td class="var-table-def">The word <tt>square</tt> is stripped from the press name. A quit press is moved onto the asterisk column and cleared here.</td>
+        <td class="var-table-def">The word <tt>square</tt> is stripped from the press name. A quit press is <!-- moved onto the asterisk column and --> cleared here.</td>
       </tr>
       <tr>
         <td class="var-table-label">Block</td>
@@ -42,7 +42,7 @@
         </td>
         <td class="var-table-label">Row type</td>
         <td class="var-table-from"><tt>wm_data_type</tt></td>
-        <td class="var-table-def"><tt>trial</tt>, <tt>response</tt>, <tt>asterisk</tt>, <tt>asterisk confirm</tt>, or <tt>exclude response</tt> for a tap that came before the asterisk menu opened.</td>
+        <td class="var-table-def"><tt>trial</tt>, <tt>response</tt>, <!-- <tt>asterisk</tt>, <tt>asterisk confirm</tt>, --> <tt>quit</tt>, or <tt>exclude response</tt> for a tap that came before the quit menu opened.</td>
       </tr>
       <tr>
         <td class="var-table-label">Trial number</td>

@@ -2,7 +2,7 @@
   <section class="pipeline-stage" role="listitem">
     <h4 class="pipeline-stage-title">Read CSV</h4>
     <ul class="pipeline-stage-list">
-      <li><tt>sr_read_csv</tt>: reads a raw Pavlovia CSV and returns the Garden task rows, with asterisk presses and exit flags</li>
+      <li><tt>sr_read_csv</tt>: reads a raw Pavlovia CSV and returns the Garden task rows, with <!-- asterisk presses and --> exit flags</li>
     </ul>
   </section>
 

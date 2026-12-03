@@ -2,7 +2,7 @@
   <summary class="var-group-heading">
     <span class="io-map-mark" aria-hidden="true"></span>
     <span class="var-group-title">Trial rows</span>
-    <span class="var-group-blurb">One row for an answer, a replay, or an asterisk press</span>
+    <span class="var-group-blurb">One row for an answer or a replay <!-- , or an asterisk press --></span>
     <span class="io-map-hint io-map-hint--show">(Click here to display)</span>
     <span class="io-map-hint io-map-hint--hide">(Click to hide)</span>
   </summary>
@@ -19,8 +19,8 @@
       </thead>
       <tbody>
       <tr class="var-table-section-start">
-        <td class="var-table-section" rowspan="10"><span class="var-table-section-label">Trial rows</span></td>
-        <td class="var-table-kind var-table-kind--recoded" rowspan="3">
+        <td class="var-table-section" rowspan="9"><span class="var-table-section-label">Trial rows</span></td>
+        <td class="var-table-kind var-table-kind--recoded" rowspan="2">
           <div class="var-table-kind-stack" aria-label="Variables recoded">
             <span class="var-table-kind-label">Variables recoded</span>
           </div>
@@ -34,11 +34,13 @@
         <td class="var-table-from"><tt>emt_position_correct</tt></td>
         <td class="var-table-def"><tt>trial_correct_pos</tt> rewritten from 1 through 4 to left, center left, center right, and right. Practice rows do not have this value.</td>
       </tr>
+      <!--
       <tr>
         <td class="var-table-label">Asterisk</td>
         <td class="var-table-from"><tt>emt_asterisk</tt>, <tt>emt_asterisk_confirm</tt>, <tt>emt_asterisk_confirm_rt</tt></td>
         <td class="var-table-def">A press is stored as <tt>1</tt>. The confirm choice and its time are moved onto that press. On an asterisk row, the correct flag, the correct place, and the response time are cleared.</td>
       </tr>
+      -->
       <tr class="var-table-kind-start">
         <td class="var-table-kind var-table-kind--created" rowspan="7">
           <div class="var-table-kind-stack" aria-label="Variables created">

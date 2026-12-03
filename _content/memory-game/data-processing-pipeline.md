@@ -11,7 +11,7 @@
   <section class="pipeline-stage" role="listitem">
     <h4 class="pipeline-stage-title">Extract information</h4>
     <ul class="pipeline-stage-list">
-      <li><tt>wm_assign_data_type</tt>: marks each row as a trial, a tap, an asterisk press, or a tap to leave out</li>
+      <li><tt>wm_assign_data_type</tt>: marks each row as a trial, a tap, <!-- an asterisk press, --> a quit press, or a tap to leave out</li>
       <li><tt>wm_trial_data</tt>: numbers the trials and lines each tap up with its place in the target sequence</li>
     </ul>
   </section>

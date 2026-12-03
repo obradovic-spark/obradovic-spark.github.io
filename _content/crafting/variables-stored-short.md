@@ -40,7 +40,7 @@
   <summary class="var-group-heading">
     <span class="io-map-mark" aria-hidden="true"></span>
     <span class="var-group-title">Exit</span>
-    <span class="var-group-blurb">The X button and the asterisk menu</span>
+    <span class="var-group-blurb">The X button <!-- and the asterisk menu --></span>
     <span class="io-map-hint io-map-hint--show">(Click here to display)</span>
     <span class="io-map-hint io-map-hint--hide">(Click to hide)</span>
   </summary>
@@ -59,6 +59,7 @@
           <td class="var-table-from"><tt>cr_x_button</tt>, <tt>cr_x_button_rt</tt>, <tt>cr_x_yes</tt></td>
           <td class="var-table-def">An X press, its time, and the confirm.</td>
         </tr>
+        <!--
         <tr>
           <td class="var-table-label">Asterisk</td>
           <td class="var-table-from"><tt>cr_asterisk</tt>, <tt>cr_asterisk_rt</tt></td>
@@ -69,6 +70,7 @@
           <td class="var-table-from"><tt>asterisk_confirm</tt>, <tt>asterisk_confirm_rt</tt></td>
           <td class="var-table-def">The choice that closed the asterisk menu, and its time.</td>
         </tr>
+        -->
       </tbody>
     </table>
   </div>

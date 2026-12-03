@@ -19,21 +19,23 @@
       </thead>
       <tbody>
       <tr class="var-table-section-start">
-        <td class="var-table-section" rowspan="2"><span class="var-table-section-label">Choice rows</span></td>
-        <td class="var-table-kind var-table-kind--recoded" rowspan="2">
+        <td class="var-table-section" rowspan="1"><span class="var-table-section-label">Choice rows</span></td>
+        <td class="var-table-kind var-table-kind--recoded" rowspan="1">
           <div class="var-table-kind-stack" aria-label="Variables recoded">
             <span class="var-table-kind-label">Variables recoded</span>
           </div>
         </td>
         <td class="var-table-label">Topic after "tell me more"</td>
         <td class="var-table-from"><tt>el_topic_choice</tt>, <tt>el_subtopic_choice</tt></td>
-        <td class="var-table-def">A <tt>tell_me_more</tt> row leaves the next topic blank. Processing copies the topic and subtopic onto that next row, then joins them as <tt>t3_st2</tt>.</td>
+        <td class="var-table-def">A <tt>tell_me_more</tt> row leaves the next topic blank. Processing copies the topic and subtopic onto that next row, then joins them as <tt>t3_st2</tt>. <tt>el_end_explore</tt> is kept as an integer.</td>
       </tr>
+      <!--
       <tr>
         <td class="var-table-label">Asterisk</td>
         <td class="var-table-from"><tt>el_asterisk</tt></td>
         <td class="var-table-def">Any non-missing asterisk cell becomes <tt>1</tt>. <tt>el_end_explore</tt> is kept as an integer.</td>
       </tr>
+      -->
       </tbody>
     </table>
   </div>

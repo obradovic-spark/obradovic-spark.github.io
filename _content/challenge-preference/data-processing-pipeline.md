@@ -2,7 +2,7 @@
   <section class="pipeline-stage" role="listitem">
     <h4 class="pipeline-stage-title">Read CSV</h4>
     <ul class="pipeline-stage-list">
-      <li><tt>cp_process_trial</tt>: reads a raw Pavlovia CSV and returns one row per question, replay, or asterisk press</li>
+      <li><tt>cp_process_trial</tt>: reads a raw Pavlovia CSV and returns one row per question or replay <!-- , or asterisk press --></li>
     </ul>
   </section>
 

@@ -51,6 +51,7 @@
   </div>
 </details>
 
+<!-- Asterisk exit paths: hold for now
 <details class="io-map-panel var-group">
   <summary class="var-group-heading">
     <span class="io-map-mark" aria-hidden="true"></span>
@@ -83,3 +84,4 @@
     </table>
   </div>
 </details>
+-->

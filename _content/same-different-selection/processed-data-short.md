@@ -128,7 +128,7 @@
       <tr>
         <td class="var-table-label">Speaker and exit</td>
         <td class="var-table-from"><tt>speaker_click</tt>, <tt>exit_click</tt>, <tt>exit_end</tt></td>
-        <td class="var-table-def">A replay of the prompt, an asterisk press, and an asterisk choice that left the task.</td>
+        <td class="var-table-def">A replay of the prompt, and an exit choice that left the task. <!-- Asterisk press wording held for now. --></td>
       </tr>
       </tbody>
     </table>
@@ -169,7 +169,7 @@
       <tr>
         <td class="var-table-label">Left the task</td>
         <td class="var-table-from"><tt>sds_exit</tt>, <tt>sds_exit_label</tt></td>
-        <td class="var-table-def"><tt>1</tt> when an asterisk choice closed the task. A return from the menu does not count.</td>
+        <td class="var-table-def"><tt>1</tt> when an <!-- asterisk --> exit choice closed the task. A return from the menu does not count.</td>
       </tr>
       <tr>
         <td class="var-table-label">Knowledge-test accuracy</td>

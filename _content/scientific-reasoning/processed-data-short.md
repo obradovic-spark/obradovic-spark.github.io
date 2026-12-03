@@ -101,7 +101,7 @@
         </td>
         <td class="var-table-label">Plant at the click</td>
         <td class="var-table-from"><tt>scir_selection_4</tt></td>
-        <td class="var-table-def">Quotes removed. The plant is read from <tt>scir_mouse.x</tt> and <tt>scir_mouse.y</tt>, so a press on the submit arrow is not stored as a plant. On <tt>B4-Q2</tt> that arrow sits inside the sprinkler, and the logged name is replaced. An asterisk press is set to missing.</td>
+        <td class="var-table-def">Quotes removed. The plant is read from <tt>scir_mouse.x</tt> and <tt>scir_mouse.y</tt>, so a press on the submit arrow is not stored as a plant. On <tt>B4-Q2</tt> that arrow sits inside the sprinkler, and the logged name is replaced. <!-- An asterisk press is set to missing. --></td>
       </tr>
       <tr class="var-table-kind-start">
         <td class="var-table-kind var-table-kind--created" rowspan="3">
@@ -161,7 +161,7 @@
       <tr>
         <td class="var-table-label">Screen place</td>
         <td class="var-table-from"><tt>scir_afc4_position</tt></td>
-        <td class="var-table-def">Quotes and the doubled copy removed, and a trailing <tt>_image</tt> dropped. An asterisk press is set to missing and is not kept as an answer.</td>
+        <td class="var-table-def">Quotes and the doubled copy removed, and a trailing <tt>_image</tt> dropped. <!-- An asterisk press is set to missing and is not kept as an answer. --></td>
       </tr>
       <tr class="var-table-kind-start">
         <td class="var-table-kind var-table-kind--created" rowspan="4">
@@ -213,8 +213,8 @@
       </thead>
       <tbody>
       <tr class="var-table-section-start">
-        <td class="var-table-section" rowspan="12"><span class="var-table-section-label">Session exit, time, and scores</span></td>
-        <td class="var-table-kind var-table-kind--created" rowspan="12">
+        <td class="var-table-section" rowspan="10"><span class="var-table-section-label">Session exit, time, and scores</span></td>
+        <td class="var-table-kind var-table-kind--created" rowspan="10">
           <div class="var-table-kind-stack" aria-label="Variables created">
             <span class="var-table-kind-label">Variables created</span>
           </div>
@@ -233,6 +233,7 @@
         <td class="var-table-from"><tt>sr_quit_how</tt></td>
         <td class="var-table-def"><tt>end_game</tt>, <tt>end_session</tt>, or <tt>no_exit</tt>.</td>
       </tr>
+      <!--
       <tr>
         <td class="var-table-label">Screen at exit</td>
         <td class="var-table-from"><tt>sr_exit_item</tt></td>
@@ -243,6 +244,7 @@
         <td class="var-table-from"><tt>sr_nAsterisk</tt></td>
         <td class="var-table-def">Count of asterisk presses, including Cancel and a press with no menu choice.</td>
       </tr>
+      -->
       <tr>
         <td class="var-table-label">End game taps</td>
         <td class="var-table-from"><tt>sr_nEndGame</tt></td>

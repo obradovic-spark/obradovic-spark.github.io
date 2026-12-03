@@ -2,7 +2,7 @@
   <summary class="var-group-heading">
     <span class="io-map-mark" aria-hidden="true"></span>
     <span class="var-group-title">Question rows</span>
-    <span class="var-group-blurb">One row for an answer, a replay, or an asterisk press</span>
+    <span class="var-group-blurb">One row for an answer or a replay <!-- , or an asterisk press --></span>
     <span class="io-map-hint io-map-hint--show">(Click here to display)</span>
     <span class="io-map-hint io-map-hint--hide">(Click to hide)</span>
   </summary>
@@ -52,7 +52,7 @@
       <tr>
         <td class="var-table-label">Row type</td>
         <td class="var-table-from"><tt>cp_data_type</tt></td>
-        <td class="var-table-def"><tt>response</tt>, <tt>replay audio</tt>, or <tt>asterisk</tt>.</td>
+        <td class="var-table-def"><tt>response</tt> or <tt>replay audio</tt><!-- , or <tt>asterisk</tt> -->.</td>
       </tr>
       <tr>
         <td class="var-table-label">Response time</td>
