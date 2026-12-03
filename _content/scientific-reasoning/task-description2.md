@@ -62,9 +62,7 @@ The questions in the Garden task use three different item formats:
               <img src="{{ '/assets/images/sci-reasoning/sr-4afc-1.png' | relative_url }}" alt="4AFC example: story screen about birds eating berries">
             </figure>
             <span class="format-screen-flow__arrow" aria-hidden="true">→</span>
-            <figure class="format-screen-flow__shot">
-              <img src="{{ '/assets/images/sci-reasoning/sr-4afc-2.png' | relative_url }}" alt="4AFC example: morning and evening bush screens">
-            </figure>
+            <span class="format-screen-flow__arrow" aria-hidden="true">→</span>
             <span class="format-screen-flow__arrow" aria-hidden="true">→</span>
             <figure class="format-screen-flow__shot format-screen-flow__shot--item">
               <figcaption class="format-screen-flow__item-label">Four forced-alternative choice (4AFC) item</figcaption>
