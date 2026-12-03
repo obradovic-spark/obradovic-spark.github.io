@@ -974,6 +974,60 @@ body[data-active-task="challenging-situations"] {
   background: #fff;
 }
 
+.craft-combo-panel--secondary {
+  width: min(100%, 54rem);
+  border-color: #713f12;
+}
+
+.craft-combo-panel--secondary .craft-combo-title {
+  color: #713f12;
+  background: color-mix(in srgb, #a16207 22%, #fff7ed);
+  border-bottom-color: #713f12;
+}
+
+.craft-combo-panel--secondary .craft-combo-group-label {
+  background: color-mix(in srgb, #a16207 16%, #fff7ed);
+  border-right-color: color-mix(in srgb, #713f12 45%, #e7e5e4);
+}
+
+.craft-combo-panel--secondary .craft-combo-group-label-text,
+.craft-combo-panel--secondary .craft-combo-op {
+  color: #713f12;
+}
+
+.craft-combo-panel--secondary .craft-combo-icon--result img {
+  border-color: #111;
+  background: #fff;
+}
+
+.craft-combo-sec-group {
+  display: grid;
+  grid-template-columns: 2.35rem minmax(0, 1fr);
+  border-top: 2px solid #713f12;
+}
+
+.craft-combo-sec-group:first-of-type {
+  border-top: none;
+}
+
+.craft-combo-sec-group .craft-combo-group-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100%;
+}
+
+.craft-combo-sec-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.95rem 1.35rem;
+  padding: 0.55rem 0.65rem;
+}
+
+.craft-combo-sec-grid > .craft-combo-formula:last-child:nth-child(3n + 1) {
+  grid-column: 2;
+}
+
 .craft-combo-title {
   margin: 0;
   padding: 0.55rem 0.85rem;
@@ -994,7 +1048,7 @@ body[data-active-task="challenging-situations"] {
 
 .craft-combo-table td {
   width: 50%;
-  padding: 0.4rem 0.45rem;
+  padding: 0.5rem 0.7rem;
   vertical-align: middle;
   border: none;
 }
@@ -1031,20 +1085,25 @@ body[data-active-task="challenging-situations"] {
 }
 
 .craft-combo-formula {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.28rem;
+  display: grid;
+  grid-template-columns: 3.5rem 0.65rem 3.5rem 0.65rem 3.5rem;
+  align-items: start;
+  justify-items: center;
+  column-gap: 0.05rem;
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
   min-width: 0;
 }
 
 .craft-combo-op {
-  flex: 0 0 auto;
   font-family: "Fraunces", Georgia, serif;
   font-size: 0.95rem;
   font-weight: 700;
   color: var(--task-accent-deep, #a16207);
   line-height: 1;
+  margin-top: calc(0.18rem + 1.075rem);
+  transform: translateY(-50%);
 }
 
 .craft-combo-icon {
@@ -1053,6 +1112,8 @@ body[data-active-task="challenging-situations"] {
   align-items: center;
   gap: 0.18rem;
   margin: 0;
+  width: 100%;
+  max-width: 3.5rem;
   min-width: 0;
 }
 
@@ -1103,6 +1164,9 @@ body[data-active-task="challenging-situations"] {
   font-weight: 600;
   color: #44403c;
   line-height: 1.1;
+  text-align: center;
+  overflow-wrap: anywhere;
+  max-width: 100%;
 }
 
 .craft-combo-formula--repeat {
@@ -1119,7 +1183,8 @@ body[data-active-task="challenging-situations"] {
 }
 
 @media (max-width: 40rem) {
-  .craft-combo-panel {
+  .craft-combo-panel,
+  .craft-combo-panel--secondary {
     width: 100%;
   }
 
@@ -1127,8 +1192,8 @@ body[data-active-task="challenging-situations"] {
     padding: 0.3rem 0.25rem;
   }
 
-  .craft-combo-formula {
-    gap: 0.18rem;
+  .craft-combo-op {
+    margin-top: calc(0.12rem + 0.875rem);
   }
 
   .craft-combo-icon img {
@@ -1147,6 +1212,28 @@ body[data-active-task="challenging-situations"] {
 
   .craft-combo-group-label-text {
     font-size: 0.64rem;
+  }
+
+  .craft-combo-sec-group {
+    grid-template-columns: 1.85rem minmax(0, 1fr);
+  }
+
+  .craft-combo-formula {
+    grid-template-columns: 3.1rem 0.55rem 3.1rem 0.55rem 3.1rem;
+  }
+
+  .craft-combo-icon {
+    max-width: 3.1rem;
+  }
+
+  .craft-combo-sec-grid {
+    grid-template-columns: 1fr;
+    gap: 0.7rem;
+    padding: 0.4rem 0.45rem;
+  }
+
+  .craft-combo-sec-grid > .craft-combo-formula:last-child:nth-child(3n + 1) {
+    grid-column: 1;
   }
 }
 
