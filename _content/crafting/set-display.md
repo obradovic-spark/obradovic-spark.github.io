@@ -697,5 +697,321 @@
         </tbody>
       </table>
     </div>
+
+    <div class="craft-combo-panel craft-combo-panel--secondary">
+      <h4 class="craft-combo-title">Secondary combinations</h4>
+
+      <div class="craft-combo-sec-group">
+        <div class="craft-combo-group-label">
+          <span class="craft-combo-group-label-text">Water combinations</span>
+        </div>
+        <div class="craft-combo-sec-grid">
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/water.jpeg' | relative_url }}" alt=""><figcaption>Water</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/pond.jpeg' | relative_url }}" alt=""><figcaption>Pond</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/ocean.jpeg' | relative_url }}" alt=""><figcaption>Ocean</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/water.jpeg' | relative_url }}" alt=""><figcaption>Water</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/boat.jpeg' | relative_url }}" alt=""><figcaption>Boat</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/submarine.jpeg' | relative_url }}" alt=""><figcaption>Submarine</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/water.jpeg' | relative_url }}" alt=""><figcaption>Water</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/friends.jpeg' | relative_url }}" alt=""><figcaption>Friends</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/pool.jpeg' | relative_url }}" alt=""><figcaption>Pool</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/water.jpeg' | relative_url }}" alt=""><figcaption>Water</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/sand.jpeg' | relative_url }}" alt=""><figcaption>Sand</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/beach.jpeg' | relative_url }}" alt=""><figcaption>Beach</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/water.jpeg' | relative_url }}" alt=""><figcaption>Water</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/hammer.jpeg' | relative_url }}" alt=""><figcaption>Hammer</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/fountain.jpeg' | relative_url }}" alt=""><figcaption>Fountain</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/water.jpeg' | relative_url }}" alt=""><figcaption>Water</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/jewel.jpeg' | relative_url }}" alt=""><figcaption>Jewel</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/pearl.jpeg' | relative_url }}" alt=""><figcaption>Pearl</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/water.jpeg' | relative_url }}" alt=""><figcaption>Water</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/rain.jpeg' | relative_url }}" alt=""><figcaption>Rain</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/puddle.jpeg' | relative_url }}" alt=""><figcaption>Puddle</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/water.jpeg' | relative_url }}" alt=""><figcaption>Water</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/kite.jpeg' | relative_url }}" alt=""><figcaption>Kite</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/surfboard.jpeg' | relative_url }}" alt=""><figcaption>Surfboard</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/water.jpeg' | relative_url }}" alt=""><figcaption>Water</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/mountain.jpeg' | relative_url }}" alt=""><figcaption>Mountain</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/snow.jpeg' | relative_url }}" alt=""><figcaption>Snow</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/water.jpeg' | relative_url }}" alt=""><figcaption>Water</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/storm.jpeg' | relative_url }}" alt=""><figcaption>Storm</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/lightning.jpeg' | relative_url }}" alt=""><figcaption>Lightning</figcaption></figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="craft-combo-sec-group">
+        <div class="craft-combo-group-label">
+          <span class="craft-combo-group-label-text">Human combinations</span>
+        </div>
+        <div class="craft-combo-sec-grid">
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/human.jpeg' | relative_url }}" alt=""><figcaption>Human</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/pond.jpeg' | relative_url }}" alt=""><figcaption>Pond</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/fishing pole.jpeg' | relative_url }}" alt=""><figcaption>Fishing pole</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/human.jpeg' | relative_url }}" alt=""><figcaption>Human</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/boat.jpeg' | relative_url }}" alt=""><figcaption>Boat</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/sailor.jpeg' | relative_url }}" alt=""><figcaption>Sailor</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/human.jpeg' | relative_url }}" alt=""><figcaption>Human</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/friends.jpeg' | relative_url }}" alt=""><figcaption>Friends</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/party.jpeg' | relative_url }}" alt=""><figcaption>Party</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/human.jpeg' | relative_url }}" alt=""><figcaption>Human</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/sand.jpeg' | relative_url }}" alt=""><figcaption>Sand</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/sandcastle.jpeg' | relative_url }}" alt=""><figcaption>Sandcastle</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/human.jpeg' | relative_url }}" alt=""><figcaption>Human</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/hammer.jpeg' | relative_url }}" alt=""><figcaption>Hammer</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/nail.jpeg' | relative_url }}" alt=""><figcaption>Nail</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/human.jpeg' | relative_url }}" alt=""><figcaption>Human</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/jewel.jpeg' | relative_url }}" alt=""><figcaption>Jewel</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/necklace.jpeg' | relative_url }}" alt=""><figcaption>Necklace</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/human.jpeg' | relative_url }}" alt=""><figcaption>Human</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/rain.jpeg' | relative_url }}" alt=""><figcaption>Rain</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/umbrella.jpeg' | relative_url }}" alt=""><figcaption>Umbrella</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/human.jpeg' | relative_url }}" alt=""><figcaption>Human</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/kite.jpeg' | relative_url }}" alt=""><figcaption>Kite</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/hot air balloon.jpeg' | relative_url }}" alt=""><figcaption>Hot air balloon</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/human.jpeg' | relative_url }}" alt=""><figcaption>Human</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/mountain.jpeg' | relative_url }}" alt=""><figcaption>Mountain</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/climber.jpeg' | relative_url }}" alt=""><figcaption>Climber</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/human.jpeg' | relative_url }}" alt=""><figcaption>Human</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/storm.jpeg' | relative_url }}" alt=""><figcaption>Storm</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/flood.jpeg' | relative_url }}" alt=""><figcaption>Flood</figcaption></figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="craft-combo-sec-group">
+        <div class="craft-combo-group-label">
+          <span class="craft-combo-group-label-text">Stone combinations</span>
+        </div>
+        <div class="craft-combo-sec-grid">
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/stone.jpeg' | relative_url }}" alt=""><figcaption>Stone</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/pond.jpeg' | relative_url }}" alt=""><figcaption>Pond</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/splash.jpeg' | relative_url }}" alt=""><figcaption>Splash</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/stone.jpeg' | relative_url }}" alt=""><figcaption>Stone</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/boat.jpeg' | relative_url }}" alt=""><figcaption>Boat</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/anchor.jpeg' | relative_url }}" alt=""><figcaption>Anchor</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/stone.jpeg' | relative_url }}" alt=""><figcaption>Stone</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/friends.jpeg' | relative_url }}" alt=""><figcaption>Friends</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/seesaw.jpeg' | relative_url }}" alt=""><figcaption>Seesaw</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/stone.jpeg' | relative_url }}" alt=""><figcaption>Stone</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/sand.jpeg' | relative_url }}" alt=""><figcaption>Sand</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/pebbles.jpeg' | relative_url }}" alt=""><figcaption>Pebbles</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/stone.jpeg' | relative_url }}" alt=""><figcaption>Stone</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/hammer.jpeg' | relative_url }}" alt=""><figcaption>Hammer</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/statue.jpeg' | relative_url }}" alt=""><figcaption>Statue</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/stone.jpeg' | relative_url }}" alt=""><figcaption>Stone</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/jewel.jpeg' | relative_url }}" alt=""><figcaption>Jewel</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/diamond.jpeg' | relative_url }}" alt=""><figcaption>Diamond</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/stone.jpeg' | relative_url }}" alt=""><figcaption>Stone</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/rain.jpeg' | relative_url }}" alt=""><figcaption>Rain</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/waterfall.jpeg' | relative_url }}" alt=""><figcaption>Waterfall</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/stone.jpeg' | relative_url }}" alt=""><figcaption>Stone</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/kite.jpeg' | relative_url }}" alt=""><figcaption>Kite</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/catapult.jpeg' | relative_url }}" alt=""><figcaption>Catapult</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/stone.jpeg' | relative_url }}" alt=""><figcaption>Stone</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/mountain.jpeg' | relative_url }}" alt=""><figcaption>Mountain</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/cave.jpeg' | relative_url }}" alt=""><figcaption>Cave</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/stone.jpeg' | relative_url }}" alt=""><figcaption>Stone</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/storm.jpeg' | relative_url }}" alt=""><figcaption>Storm</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/eathquake.jpeg' | relative_url }}" alt=""><figcaption>Earthquake</figcaption></figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="craft-combo-sec-group">
+        <div class="craft-combo-group-label">
+          <span class="craft-combo-group-label-text">Wind combinations</span>
+        </div>
+        <div class="craft-combo-sec-grid">
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/wind.jpeg' | relative_url }}" alt=""><figcaption>Wind</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/pond.jpeg' | relative_url }}" alt=""><figcaption>Pond</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/waves.jpeg' | relative_url }}" alt=""><figcaption>Waves</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/wind.jpeg' | relative_url }}" alt=""><figcaption>Wind</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/boat.jpeg' | relative_url }}" alt=""><figcaption>Boat</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/sailboat.jpeg' | relative_url }}" alt=""><figcaption>Sailboat</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/wind.jpeg' | relative_url }}" alt=""><figcaption>Wind</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/friends.jpeg' | relative_url }}" alt=""><figcaption>Friends</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/frisbee.jpeg' | relative_url }}" alt=""><figcaption>Frisbee</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/wind.jpeg' | relative_url }}" alt=""><figcaption>Wind</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/sand.jpeg' | relative_url }}" alt=""><figcaption>Sand</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/desert.jpeg' | relative_url }}" alt=""><figcaption>Desert</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/wind.jpeg' | relative_url }}" alt=""><figcaption>Wind</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/hammer.jpeg' | relative_url }}" alt=""><figcaption>Hammer</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/windmill.jpeg' | relative_url }}" alt=""><figcaption>Windmill</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/wind.jpeg' | relative_url }}" alt=""><figcaption>Wind</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/jewel.jpeg' | relative_url }}" alt=""><figcaption>Jewel</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/wind chime.jpeg' | relative_url }}" alt=""><figcaption>Wind chime</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/wind.jpeg' | relative_url }}" alt=""><figcaption>Wind</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/rain.jpeg' | relative_url }}" alt=""><figcaption>Rain</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/fog.jpeg' | relative_url }}" alt=""><figcaption>Fog</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/wind.jpeg' | relative_url }}" alt=""><figcaption>Wind</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/kite.jpeg' | relative_url }}" alt=""><figcaption>Kite</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/airplane.jpeg' | relative_url }}" alt=""><figcaption>Airplane</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/wind.jpeg' | relative_url }}" alt=""><figcaption>Wind</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/mountain.jpeg' | relative_url }}" alt=""><figcaption>Mountain</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/clouds.jpeg' | relative_url }}" alt=""><figcaption>Clouds</figcaption></figure>
+          </div>
+          <div class="craft-combo-formula">
+            <figure class="craft-combo-icon craft-combo-icon--green"><img src="{{ '/assets/images/crafting/icons-2/wind.jpeg' | relative_url }}" alt=""><figcaption>Wind</figcaption></figure>
+            <span class="craft-combo-op">+</span>
+            <figure class="craft-combo-icon craft-combo-icon--purple"><img src="{{ '/assets/images/crafting/icons-2/storm.jpeg' | relative_url }}" alt=""><figcaption>Storm</figcaption></figure>
+            <span class="craft-combo-op">→</span>
+            <figure class="craft-combo-icon craft-combo-icon--result"><img src="{{ '/assets/images/crafting/icons-2/tornado.jpeg' | relative_url }}" alt=""><figcaption>Tornado</figcaption></figure>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 </details>
