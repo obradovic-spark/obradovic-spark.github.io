@@ -1,0 +1,1 @@
+- Strategy labels written by the pipeline for situations 1 through 10: aggressive, cry, avoidant, and prosocial. This is the coding scheme in the report, not a separate construct name.

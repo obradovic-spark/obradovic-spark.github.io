@@ -1,0 +1,1 @@
+Challenge Preference is a <b>tablet-based task</b> in which <hi>children choose between two answers</hi>. One of the two answers is the challenge option. The task records the side the child picked and whether that side was the challenge.
