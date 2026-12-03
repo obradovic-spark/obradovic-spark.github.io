@@ -17,11 +17,6 @@
       </thead>
       <tbody>
         <tr>
-          <td class="var-table-label">Task label</td>
-          <td class="var-table-from"><tt>current_task</tt></td>
-          <td class="var-table-def">Rows kept for this task contain <tt>explore_and_learn</tt>.</td>
-        </tr>
-        <tr>
           <td class="var-table-label">Language</td>
           <td class="var-table-from"><tt>language</tt></td>
           <td class="var-table-def">Language stored on the file. Missing when the column is absent.</td>

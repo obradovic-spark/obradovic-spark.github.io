@@ -17,11 +17,6 @@
       </thead>
       <tbody>
         <tr>
-          <td class="var-table-label">Task label</td>
-          <td class="var-table-from"><tt>current_task</tt></td>
-          <td class="var-table-def">On a mega-task file, rows kept for this task are labeled <tt>crafting</tt>.</td>
-        </tr>
-        <tr>
           <td class="var-table-label">Trial</td>
           <td class="var-table-from"><tt>cr_trial_num</tt></td>
           <td class="var-table-def">Trial number written by the task. Each trial holds two object picks.</td>

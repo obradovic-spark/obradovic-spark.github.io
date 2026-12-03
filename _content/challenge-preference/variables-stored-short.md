@@ -72,7 +72,7 @@
         <tr>
           <td class="var-table-label">Asterisk</td>
           <td class="var-table-from"><tt>cp_asterisk</tt>, <tt>cp_asterisk_rt</tt></td>
-          <td class="var-table-def">An asterisk press and its time. The task has no <tt>current_task</tt> label, so processing starts at <tt>cp_instructions.started</tt>.</td>
+          <td class="var-table-def">An asterisk press and its time. Processing starts at <tt>cp_instructions.started</tt>.</td>
         </tr>
         <tr>
           <td class="var-table-label">Confirm screen</td>

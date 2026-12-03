@@ -17,11 +17,6 @@
       </thead>
       <tbody>
         <tr>
-          <td class="var-table-label">Task label</td>
-          <td class="var-table-from"><tt>current_task</tt></td>
-          <td class="var-table-def">On a mega-task file, rows kept for this task contain <tt>problem solving</tt>.</td>
-        </tr>
-        <tr>
           <td class="var-table-label">Block and trial</td>
           <td class="var-table-from"><tt>this_block</tt>, <tt>this_trial</tt></td>
           <td class="var-table-def">Puzzle block, and the trial label including the attempt letter.</td>

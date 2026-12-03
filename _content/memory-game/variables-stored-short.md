@@ -17,11 +17,6 @@
       </thead>
       <tbody>
         <tr>
-          <td class="var-table-label">Task label</td>
-          <td class="var-table-from"><tt>current_task</tt></td>
-          <td class="var-table-def">Rows kept for this task are labeled <tt>memory_game</tt>.</td>
-        </tr>
-        <tr>
           <td class="var-table-label">Block</td>
           <td class="var-table-from"><tt>wm_block</tt></td>
           <td class="var-table-def"><tt>forward</tt> or <tt>backward</tt>. The backward block is not in every file.</td>
