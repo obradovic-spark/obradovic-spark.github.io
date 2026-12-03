@@ -1,1 +1,1 @@
-Description of what the child sees and is asked to do to complete this task.
+Children <hi>touch one object on the yellow side and one object on the blue side</hi>. The task shows <b>the new object those two pieces make</b>. A basic piece and a later, extended piece are marked as different kinds. The X button and the asterisk can close the game.
