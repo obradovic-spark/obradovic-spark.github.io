@@ -10,7 +10,7 @@ Use these tags inside any file under `_content/<task-name>/`. They work like HTM
 | `<tt>…</tt>` | Monospace / code style (like `` `code` `` or LaTeX `\texttt{}`) | `<tt>total_play_time</tt>` |
 | `<note>…</note>` | Callout block with a colored left border | `<note>Available in English and Spanish.</note>` |
 
-Task accent colors: Busy board = pink, Scientific reasoning = orange, Crafting = yellow, Alternative solutions = cyan, Problem solving = green, Same-different selection = purple, Explore and learn = red, Memory game = blue, Challenge preference = teal.
+Task accent colors: Busy board = pink, Scientific reasoning = orange, Crafting = yellow, Alternative solutions = cyan, Problem solving = green, Same-different selection = purple, Explore and learn = red, Memory game = blue, Challenge preference = teal, Emotion matching = fuchsia, Challenging situations = indigo.
 
 ## Quick examples
 

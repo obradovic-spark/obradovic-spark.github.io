@@ -27,9 +27,9 @@ Examples:
 
 **Important:** image files used by the site must live under **`assets/images/<task>/`**, not under `_content/`. See [task-display-images.md](task-display-images.md).
 
-## Shared text (all tasks)
+## Per-task data intros
 
-Text shared across every task lives in **`_content/shared-text/`**:
+Each task folder has its own intros for the data section:
 
 - `variables-1.md` — intro above **Variables stored** (raw CSV / filename)
 - `processed-1.md` — intro above **Processed data**
@@ -42,7 +42,7 @@ Under **Variables stored** and **Processed data**:
 
 After **Performance metrics**:
 
-- **Data processing pipeline** opens an in-page dropdown when `data-processing-pipeline.md` exists for the task (Busy Board); other tasks still open `/coming-soon/`
+- **Data processing pipeline** opens an in-page dropdown from `_content/<task>/data-processing-pipeline.md`
 
 ## Task trailer video link
 
