@@ -164,7 +164,7 @@
         <tr>
           <td class="var-table-label">5-card flag</td>
           <td class="var-table-from"><tt>sds_b4t_correct</tt></td>
-          <td class="var-table-def">Whether the task accepted that pair. Kimochis2 does not score this block.</td>
+          <td class="var-table-def">Whether the task accepted that pair.</td>
         </tr>
         <tr>
           <td class="var-table-label">Shared feature</td>
