@@ -1207,56 +1207,98 @@ body[data-active-task="challenging-situations"] {
     width: 100%;
   }
 
-  .craft-combo-table td {
-    padding: 0.3rem 0.25rem;
-  }
-
   .craft-combo-op {
-    margin-top: calc(0.12rem + 0.875rem);
+    margin-top: calc(0.12rem + 0.95rem);
   }
 
   .craft-combo-icon img {
-    width: 1.75rem;
-    height: 1.75rem;
+    width: 1.9rem;
+    height: 1.9rem;
     padding: 0.12rem;
   }
 
   .craft-combo-icon figcaption {
-    font-size: 0.6rem;
-  }
-
-  .craft-combo-group-label {
-    width: 1.85rem;
-  }
-
-  .craft-combo-group-label-text {
-    font-size: 0.64rem;
-  }
-
-  .craft-combo-sec-group {
-    grid-template-columns: 1.85rem minmax(0, 1fr);
+    font-size: 0.62rem;
   }
 
   .craft-combo-formula {
-    grid-template-columns: 2.85rem 0.5rem 2.85rem 0.5rem 2.85rem;
+    grid-template-columns: 3.2rem 0.55rem 3.2rem 0.55rem 3.2rem;
   }
 
   .craft-combo-icon {
-    max-width: 2.85rem;
+    max-width: 3.2rem;
+  }
+
+  /* Basic combination tables: one formula per row */
+  .craft-combo-table,
+  .craft-combo-table tbody,
+  .craft-combo-table tr {
+    display: block;
+    width: 100%;
+  }
+
+  .craft-combo-table td {
+    display: block;
+    width: 100%;
+    padding: 0.45rem 0.55rem;
+    box-sizing: border-box;
+  }
+
+  .craft-combo-table .craft-combo-group-label {
+    display: block;
+    width: 100%;
+    padding: 0.4rem 0.55rem;
+    border-right: none;
+    border-bottom: 1px solid color-mix(in srgb, var(--task-accent-deep, #a16207) 30%, #e7e5e4);
+    text-align: center;
+  }
+
+  .craft-combo-table .craft-combo-group-label-text {
+    writing-mode: horizontal-tb;
+    transform: none;
+    font-size: 0.78rem;
+  }
+
+  .craft-combo-group-start > th,
+  .craft-combo-group-start > td {
+    border-top: 2px solid var(--task-accent-deep, #a16207);
+  }
+
+  .craft-combo-group-start > td {
+    border-top: none;
+  }
+
+  .craft-combo-group-start:first-child > th {
+    border-top: none;
+  }
+
+  /* Secondary combination tables: one formula per row */
+  .craft-combo-sec-group {
+    grid-template-columns: 1fr;
+  }
+
+  .craft-combo-sec-group .craft-combo-group-label {
+    width: 100%;
+    padding: 0.4rem 0.55rem;
+    border-right: none;
+    border-bottom: 1px solid color-mix(in srgb, #713f12 30%, #e7e5e4);
+  }
+
+  .craft-combo-sec-group .craft-combo-group-label-text {
+    writing-mode: horizontal-tb;
+    transform: none;
+    font-size: 0.78rem;
   }
 
   .craft-combo-sec-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0.75rem 0.85rem;
-    padding: 0.4rem 0.45rem;
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    padding: 0.45rem 0.5rem;
   }
 
-  .craft-combo-sec-grid > .craft-combo-formula:last-child:nth-child(3n + 1) {
-    grid-column: auto;
-  }
-
+  .craft-combo-sec-grid > .craft-combo-formula:last-child:nth-child(3n + 1),
   .craft-combo-sec-grid > .craft-combo-formula:last-child:nth-child(odd) {
-    grid-column: 1 / -1;
+    grid-column: auto;
   }
 }
 
