@@ -1,1 +1,2 @@
-- Key finding to be added.
+- Total exploration from this task (i.e., total number of facts explored) was positively related to other direct assessments of both curiosity and creativity, and positively associated with age. Children’s efficiency of exploration, defined as the number of facts explored divided by exploration time, was also positively associated with age, suggesting that this metric is sensitive to developmental change. 
+
