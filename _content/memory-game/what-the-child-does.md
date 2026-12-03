@@ -1,1 +1,1 @@
-Description of what the child sees and is asked to do to complete this task.
+Children <hi>see a sequence of squares</hi>, then <b>touch those squares</b>. Practice comes before the test trials in a block. A quit press opens the exit menu.
