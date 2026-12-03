@@ -11,4 +11,3 @@ Our Explore and Learn task makes major changes to the task design created by Jir
 </ul>
 </div> 
 
-The child is first presented with the topic selection screen, which includes eight images. Seven of these represent specific topics they can explore (i.e., animals, food, nature, the human body, sports and hobbies, space, traveling), and one is a “mystery” topic that includes a mix of facts about various topics. 
