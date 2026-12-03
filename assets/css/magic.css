@@ -2752,6 +2752,76 @@ body[data-active-task]:not([data-active-task="busy-board"]) .var-table--full .va
   color: var(--text);
 }
 
+.report-body .metric-table .metric-def-lead {
+  margin: 0 0 0.65rem;
+}
+
+.report-body .metric-table .metric-def-note {
+  margin: 0.65rem 0 0;
+}
+
+.report-body .metric-table .metric-def-list {
+  margin: 0;
+  padding-left: 1.15rem;
+}
+
+.report-body .metric-table .metric-def-list li {
+  margin: 0.35rem 0;
+}
+
+.report-body .metric-table .metric-def-list li:first-child {
+  margin-top: 0;
+}
+
+.report-body .metric-table .metric-def-list li:last-child {
+  margin-bottom: 0;
+}
+
+.report-body .metric-table .metric-inset-table {
+  width: 100%;
+  margin: 0;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid color-mix(in srgb, var(--task-accent, #f97316) 32%, var(--border));
+  border-radius: 0.4rem;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--task-accent, #f97316) 4%, var(--surface));
+}
+
+.report-body .metric-table .metric-inset-table th,
+.report-body .metric-table .metric-inset-table td {
+  border-right: 1px solid color-mix(in srgb, var(--task-accent, #f97316) 24%, var(--border));
+  border-bottom: 1px solid color-mix(in srgb, var(--task-accent, #f97316) 24%, var(--border));
+  vertical-align: top;
+  padding: 0.5rem 0.65rem;
+  font-size: 0.95rem;
+  line-height: 1.45;
+  background: transparent;
+}
+
+.report-body .metric-table .metric-inset-table th:last-child,
+.report-body .metric-table .metric-inset-table td:last-child {
+  border-right: none;
+}
+
+.report-body .metric-table .metric-inset-table tr:last-child th,
+.report-body .metric-table .metric-inset-table tr:last-child td {
+  border-bottom: none;
+}
+
+.report-body .metric-table .metric-inset-table th {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-align: center;
+  color: var(--task-accent-deep, var(--text));
+  background: color-mix(in srgb, var(--task-accent, #f97316) 10%, var(--surface));
+}
+
+.report-body .metric-table .metric-inset-table td.metric-inset-empty {
+  background: color-mix(in srgb, var(--task-accent, #f97316) 3%, #f5f5f4);
+}
+
 .report-body .stage-table .metric-def {
   width: 48%;
 }
@@ -2772,7 +2842,7 @@ body[data-active-task]:not([data-active-task="busy-board"]) .var-table--full .va
   border-radius: 0.35rem;
 }
 
-.report-body table:not(.var-table):not(.item-format-table):not(.metric-table) {
+.report-body table:not(.var-table):not(.item-format-table):not(.metric-table):not(.metric-inset-table) {
   width: 90%;
   margin: 0.35rem auto 0.85rem;
   border-collapse: separate;
@@ -2784,25 +2854,25 @@ body[data-active-task]:not([data-active-task="busy-board"]) .var-table--full .va
   overflow: hidden;
 }
 
-.report-body table:not(.var-table):not(.item-format-table):not(.metric-table) th,
-.report-body table:not(.var-table):not(.item-format-table):not(.metric-table) td {
+.report-body table:not(.var-table):not(.item-format-table):not(.metric-table):not(.metric-inset-table) th,
+.report-body table:not(.var-table):not(.item-format-table):not(.metric-table):not(.metric-inset-table) td {
   padding: 0.65rem 0.85rem;
   vertical-align: middle;
   border-right: 1.5px solid var(--task-accent, var(--border));
   border-bottom: 1.5px solid var(--task-accent, var(--border));
 }
 
-.report-body table:not(.var-table):not(.item-format-table):not(.metric-table) th:last-child,
-.report-body table:not(.var-table):not(.item-format-table):not(.metric-table) td:last-child {
+.report-body table:not(.var-table):not(.item-format-table):not(.metric-table):not(.metric-inset-table) th:last-child,
+.report-body table:not(.var-table):not(.item-format-table):not(.metric-table):not(.metric-inset-table) td:last-child {
   border-right: none;
 }
 
-.report-body table:not(.var-table):not(.item-format-table):not(.metric-table) tr:last-child th,
-.report-body table:not(.var-table):not(.item-format-table):not(.metric-table) tr:last-child td {
+.report-body table:not(.var-table):not(.item-format-table):not(.metric-table):not(.metric-inset-table) tr:last-child th,
+.report-body table:not(.var-table):not(.item-format-table):not(.metric-table):not(.metric-inset-table) tr:last-child td {
   border-bottom: none;
 }
 
-.report-body table:not(.var-table):not(.item-format-table):not(.metric-table) th {
+.report-body table:not(.var-table):not(.item-format-table):not(.metric-table):not(.metric-inset-table) th {
   font-family: "Fraunces", Georgia, serif;
   font-size: 0.95rem;
   font-weight: 600;
@@ -2810,24 +2880,24 @@ body[data-active-task]:not([data-active-task="busy-board"]) .var-table--full .va
   background: color-mix(in srgb, var(--task-accent) 8%, var(--surface));
 }
 
-.report-body table:not(.var-table):not(.item-format-table):not(.metric-table) th:first-child,
-.report-body table:not(.var-table):not(.item-format-table):not(.metric-table) td:first-child {
+.report-body table:not(.var-table):not(.item-format-table):not(.metric-table):not(.metric-inset-table) th:first-child,
+.report-body table:not(.var-table):not(.item-format-table):not(.metric-table):not(.metric-inset-table) td:first-child {
   width: 22%;
   white-space: normal;
 }
 
-.report-body table:not(.var-table):not(.item-format-table):not(.metric-table) td:first-child .tt {
+.report-body table:not(.var-table):not(.item-format-table):not(.metric-table):not(.metric-inset-table) td:first-child .tt {
   display: inline-block;
   margin: 0.12rem 0;
 }
 
-.report-body table:not(.var-table):not(.item-format-table):not(.metric-table) th:nth-child(2),
-.report-body table:not(.var-table):not(.item-format-table):not(.metric-table) td:nth-child(2) {
+.report-body table:not(.var-table):not(.item-format-table):not(.metric-table):not(.metric-inset-table) th:nth-child(2),
+.report-body table:not(.var-table):not(.item-format-table):not(.metric-table):not(.metric-inset-table) td:nth-child(2) {
   width: 48%;
 }
 
-.report-body table:not(.var-table):not(.item-format-table):not(.metric-table) th:last-child,
-.report-body table:not(.var-table):not(.item-format-table):not(.metric-table) td:last-child {
+.report-body table:not(.var-table):not(.item-format-table):not(.metric-table):not(.metric-inset-table) th:last-child,
+.report-body table:not(.var-table):not(.item-format-table):not(.metric-table):not(.metric-inset-table) td:last-child {
   width: 30%;
 }
 
