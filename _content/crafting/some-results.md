@@ -1,2 +1,1 @@
-- Key finding to be added.
 Metrics for this assessment demonstrate variability for children between 3 and 10 years old. The Crafting task further demonstrates evidence of convergent validity with teacher-reported curiosity and creativity, as well as with child-reported creativity and challenge preference. It is also positively correlated with other curiosity and creativity tasks. The Crafting task metrics show a significant, positive linear association with age, indicating sensitivity to developmental change. The validation results do not differ based on child gender. 

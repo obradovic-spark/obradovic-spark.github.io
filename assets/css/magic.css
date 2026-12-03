@@ -965,6 +965,183 @@ body[data-active-task="challenging-situations"] {
   margin-top: 1.5rem;
 }
 
+.craft-combo-panel {
+  width: min(100%, 46rem);
+  margin: 0.35rem auto 0;
+  border: 2.5px solid var(--task-accent-deep, #a16207);
+  border-radius: 0.85rem;
+  overflow: hidden;
+  background: #fff;
+}
+
+.craft-combo-title {
+  margin: 0;
+  padding: 0.55rem 0.85rem;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--task-accent-deep, #a16207);
+  text-align: center;
+  background: color-mix(in srgb, var(--task-accent, #eab308) 16%, #fff);
+  border-bottom: 2px solid var(--task-accent-deep, #a16207);
+}
+
+.craft-combo-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.craft-combo-table td {
+  width: 50%;
+  padding: 0.4rem 0.45rem;
+  vertical-align: middle;
+  border: none;
+}
+
+.craft-combo-group-start > th,
+.craft-combo-group-start > td {
+  border-top: 2px solid var(--task-accent-deep, #a16207);
+}
+
+.craft-combo-group-start:first-child > th,
+.craft-combo-group-start:first-child > td {
+  border-top: none;
+}
+
+.craft-combo-group-label {
+  width: 2.35rem;
+  padding: 0.45rem 0.2rem;
+  vertical-align: middle;
+  text-align: center;
+  background: color-mix(in srgb, var(--task-accent, #eab308) 10%, #fff);
+  border-right: 1.5px solid color-mix(in srgb, var(--task-accent-deep, #a16207) 40%, #e7e5e4);
+}
+
+.craft-combo-group-label-text {
+  display: inline-block;
+  font-family: "DM Sans", system-ui, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--task-accent-deep, #a16207);
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  white-space: nowrap;
+}
+
+.craft-combo-formula {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.28rem;
+  min-width: 0;
+}
+
+.craft-combo-op {
+  flex: 0 0 auto;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--task-accent-deep, #a16207);
+  line-height: 1;
+}
+
+.craft-combo-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.18rem;
+  margin: 0;
+  min-width: 0;
+}
+
+.craft-combo-icon img {
+  display: block;
+  width: 2.15rem;
+  height: 2.15rem;
+  object-fit: contain;
+  padding: 0.18rem;
+  border-radius: 0.4rem;
+  background: #fff;
+  box-sizing: content-box;
+}
+
+.craft-combo-icon--yellow img {
+  border: 2px solid #eab308;
+  background: #fff;
+}
+
+.craft-combo-icon--blue img {
+  border: 2px solid #2563eb;
+  background: #fff;
+}
+
+.craft-combo-icon--result img {
+  border: 2px solid #2563eb;
+  background: color-mix(in srgb, #2563eb 10%, #fff);
+}
+
+.craft-combo-icon figcaption {
+  font-family: "DM Sans", system-ui, sans-serif;
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: #44403c;
+  line-height: 1.1;
+}
+
+.craft-combo-formula--repeat {
+  opacity: 0.55;
+}
+
+.craft-combo-formula--repeat .craft-combo-icon img {
+  filter: grayscale(0.45);
+}
+
+.craft-combo-formula--repeat .craft-combo-op,
+.craft-combo-formula--repeat .craft-combo-icon figcaption {
+  color: #8a8680;
+}
+
+@media (max-width: 40rem) {
+  .craft-combo-panel {
+    width: 100%;
+  }
+
+  .craft-combo-table,
+  .craft-combo-table tbody,
+  .craft-combo-table tr,
+  .craft-combo-table th,
+  .craft-combo-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .craft-combo-group-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 0.4rem 0.55rem;
+    border-right: none;
+    border-bottom: 1px solid color-mix(in srgb, var(--task-accent-deep, #a16207) 28%, #e7e5e4);
+  }
+
+  .craft-combo-group-label-text {
+    writing-mode: horizontal-tb;
+    transform: none;
+  }
+
+  .craft-combo-table td {
+    padding: 0.35rem 0.45rem;
+  }
+
+  .craft-combo-icon img {
+    width: 1.9rem;
+    height: 1.9rem;
+  }
+}
+
 .set-display--matrix {
   width: 100%;
   max-width: 48rem;
