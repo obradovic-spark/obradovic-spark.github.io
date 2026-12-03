@@ -1,7 +1,7 @@
 <div class="io-map-panel var-group var-group--static">
   <div class="var-group-heading">
     <span class="io-map-mark" aria-hidden="true"></span>
-    <span class="var-group-title">Picks</span>
+    <span class="var-group-title">Selections</span>
   </div>
   <div class="var-group-body">
     <table class="var-table var-table--full">
@@ -16,7 +16,7 @@
       </thead>
       <tbody>
       <tr class="var-table-section-start">
-        <td class="var-table-section" rowspan="4"><span class="var-table-section-label">Picks</span></td>
+        <td class="var-table-section" rowspan="4"><span class="var-table-section-label">Selections</span></td>
         <td class="var-table-kind var-table-kind--recoded" rowspan="3">
           <div class="var-table-kind-stack" aria-label="Variables recoded">
             <span class="var-table-kind-label">Variables recoded</span>
@@ -42,9 +42,9 @@
             <span class="var-table-kind-label">Variables created</span>
           </div>
         </td>
-        <td class="var-table-label">Pick number</td>
+        <td class="var-table-label">Selection number</td>
         <td class="var-table-from"><tt>cr_trial_index</tt></td>
-        <td class="var-table-def"><tt>1</tt> or <tt>2</tt> for the two picks inside one trial.</td>
+        <td class="var-table-def"><tt>1</tt> or <tt>2</tt> for the two selections inside one trial.</td>
       </tr>
       </tbody>
     </table>

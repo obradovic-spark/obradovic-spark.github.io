@@ -1,7 +1,7 @@
 <div class="io-map-panel var-group var-group--static">
   <div class="var-group-heading">
     <span class="io-map-mark" aria-hidden="true"></span>
-    <span class="var-group-title">Picks and creations</span>
+    <span class="var-group-title">Selections and creations</span>
   </div>
   <div class="var-group-body">
     <table class="var-table">
@@ -16,10 +16,10 @@
         <tr>
           <td class="var-table-label">Trial</td>
           <td class="var-table-from"><tt>cr_trial_num</tt></td>
-          <td class="var-table-def">Trial number written by the task. Each trial holds two object picks.</td>
+          <td class="var-table-def">Trial number written by the task. Each trial holds two object selections.</td>
         </tr>
         <tr>
-          <td class="var-table-label">Object picked</td>
+          <td class="var-table-label">Object selected</td>
           <td class="var-table-from"><tt>cr_object_selected</tt>, <tt>cr_object_rt</tt></td>
           <td class="var-table-def">The piece the child touched, including a <tt>type0</tt> or <tt>type1</tt> prefix, and the time of that touch.</td>
         </tr>
