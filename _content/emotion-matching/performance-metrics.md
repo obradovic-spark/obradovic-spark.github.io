@@ -1,7 +1,4 @@
 Each scored row keeps the task's <hi>correct flag</hi>, and the twelve test flags are averaged only when all twelve are present.
-
-<note>The pipeline notes that practice rows do not have a correct place, and that the practice correct flag may not be right. It also notes that a response which starts with an audio replay does not move the trial number forward.</note>
-
 Metrics derived from the stored and processed variables include:
 
 - <b>Practice:</b> <tt>emt_correct_p1</tt> and <tt>emt_correct_p2</tt>. Each is written only when that practice number appears on exactly one row.
