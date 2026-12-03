@@ -1,8 +1,6 @@
 <details class="io-map-panel var-group">
-  <summary class="var-group-heading">
+  <summary class="var-group-heading" aria-label="Processed data">
     <span class="io-map-mark" aria-hidden="true"></span>
-    <span class="var-group-title">Object choices</span>
-    <span class="var-group-blurb">The last press on each object, labeled in four ways</span>
     <span class="io-map-hint io-map-hint--show">(Click here to display)</span>
     <span class="io-map-hint io-map-hint--hide">(Click to hide)</span>
   </summary>
