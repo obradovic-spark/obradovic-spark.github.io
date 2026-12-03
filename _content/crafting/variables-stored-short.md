@@ -1,11 +1,8 @@
-<details class="io-map-panel var-group">
-  <summary class="var-group-heading">
+<div class="io-map-panel var-group var-group--static">
+  <div class="var-group-heading">
     <span class="io-map-mark" aria-hidden="true"></span>
     <span class="var-group-title">Picks and creations</span>
-    <span class="var-group-blurb">The two pieces on a trial, and the object they made</span>
-    <span class="io-map-hint io-map-hint--show">(Click here to display)</span>
-    <span class="io-map-hint io-map-hint--hide">(Click to hide)</span>
-  </summary>
+  </div>
   <div class="var-group-body">
     <table class="var-table">
       <thead>
@@ -34,16 +31,13 @@
       </tbody>
     </table>
   </div>
-</details>
+</div>
 
-<details class="io-map-panel var-group">
-  <summary class="var-group-heading">
+<div class="io-map-panel var-group var-group--static">
+  <div class="var-group-heading">
     <span class="io-map-mark" aria-hidden="true"></span>
     <span class="var-group-title">Exit</span>
-    <span class="var-group-blurb">The X button <!-- and the asterisk menu --></span>
-    <span class="io-map-hint io-map-hint--show">(Click here to display)</span>
-    <span class="io-map-hint io-map-hint--hide">(Click to hide)</span>
-  </summary>
+  </div>
   <div class="var-group-body">
     <table class="var-table">
       <thead>
@@ -74,4 +68,4 @@
       </tbody>
     </table>
   </div>
-</details>
+</div>

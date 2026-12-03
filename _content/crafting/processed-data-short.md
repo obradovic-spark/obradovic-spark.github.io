@@ -1,11 +1,8 @@
-<details class="io-map-panel var-group">
-  <summary class="var-group-heading">
+<div class="io-map-panel var-group var-group--static">
+  <div class="var-group-heading">
     <span class="io-map-mark" aria-hidden="true"></span>
     <span class="var-group-title">Picks</span>
-    <span class="var-group-blurb">Object names cleaned, and the two picks on a trial numbered</span>
-    <span class="io-map-hint io-map-hint--show">(Click here to display)</span>
-    <span class="io-map-hint io-map-hint--hide">(Click to hide)</span>
-  </summary>
+  </div>
   <div class="var-group-body">
     <table class="var-table var-table--full">
       <thead>
@@ -52,16 +49,13 @@
       </tbody>
     </table>
   </div>
-</details>
+</div>
 
-<details class="io-map-panel var-group">
-  <summary class="var-group-heading">
+<div class="io-map-panel var-group var-group--static">
+  <div class="var-group-heading">
     <span class="io-map-mark" aria-hidden="true"></span>
     <span class="var-group-title">Session counts</span>
-    <span class="var-group-blurb">Unique creations and repeats</span>
-    <span class="io-map-hint io-map-hint--show">(Click here to display)</span>
-    <span class="io-map-hint io-map-hint--hide">(Click to hide)</span>
-  </summary>
+  </div>
   <div class="var-group-body">
     <p>These counts are defined in the processing script.</p>
     <table class="var-table var-table--full">
@@ -76,15 +70,20 @@
       </thead>
       <tbody>
       <tr class="var-table-section-start">
-        <td class="var-table-section" rowspan="2"><span class="var-table-section-label">Session counts</span></td>
-        <td class="var-table-kind var-table-kind--created" rowspan="2">
+        <td class="var-table-section" rowspan="3"><span class="var-table-section-label">Session counts</span></td>
+        <td class="var-table-kind var-table-kind--created" rowspan="3">
           <div class="var-table-kind-stack" aria-label="Variables created">
             <span class="var-table-kind-label">Variables created</span>
           </div>
         </td>
         <td class="var-table-label">Unique creations</td>
-        <td class="var-table-from"><tt>cr_unique</tt>, <tt>cr_num_dup</tt></td>
-        <td class="var-table-def">How many different objects were made, not counting duplicates, and how many duplicate creations there were.</td>
+        <td class="var-table-from"><tt>cr_unique</tt></td>
+        <td class="var-table-def">How many different objects were made, not counting duplicates.</td>
+      </tr>
+      <tr>
+        <td class="var-table-label">Duplicate creations</td>
+        <td class="var-table-from"><tt>cr_num_dup</tt></td>
+        <td class="var-table-def">How many duplicate creations there were.</td>
       </tr>
       <tr>
         <td class="var-table-label">First repeat</td>
@@ -94,4 +93,4 @@
       </tbody>
     </table>
   </div>
-</details>
+</div>

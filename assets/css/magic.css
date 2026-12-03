@@ -2629,6 +2629,10 @@ body[data-active-task="same-different-selection"] .task-flow-shot--branch {
   margin: 0 0 1.15rem;
 }
 
+.var-group--static .io-map-mark {
+  display: none;
+}
+
 details.var-group > summary.var-group-heading {
   list-style: none;
   cursor: pointer;
