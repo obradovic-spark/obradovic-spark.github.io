@@ -1,1 +1,1 @@
-Description of what the child sees and is asked to do to complete this task.
+The full SDS task has <b>six blocks</b> presented in the fixed order displayed below. The Pre-K version of the task leaves out Block 6, and cuts Block 5 to only 4 trials.
