@@ -1077,9 +1077,24 @@ body[data-active-task="challenging-situations"] {
   background: #fff;
 }
 
+.craft-combo-icon--green img {
+  border: 2px solid #16a34a;
+  background: #fff;
+}
+
+.craft-combo-icon--purple img {
+  border: 2px solid #7c3aed;
+  background: #fff;
+}
+
 .craft-combo-icon--result img {
   border: 2px solid #2563eb;
   background: color-mix(in srgb, #2563eb 10%, #fff);
+}
+
+.craft-combo-panel--task2 .craft-combo-icon--result img {
+  border-color: #7c3aed;
+  background: color-mix(in srgb, #7c3aed 10%, #fff);
 }
 
 .craft-combo-icon figcaption {
