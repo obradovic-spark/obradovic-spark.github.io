@@ -1,7 +1,3 @@
-The Explore and Learn task was inspired by a former task designed by Jirout and Evans (2023) to assess curiosity with 4- to 10-year-olds. In that original task, children were presented with unlabeled, geometric shapes representing different topics that they could explore to learn interesting facts. 
-
-Our Explore and Learn task makes major changes to the task design created by Jirout and colleagues, including the addition of a variety of new metrics. 
-
 <div class="report-list--inset">
 <ul>
   <li>To minimize confounding, we added labels and relevant images to each topic so that exploration primarily reflects interest in learning new facts, and is not confounded by attraction to the shapes and colors used to represent the topics or interest in discovering what each topic is about. Our version substantially reduces the memory demands of the task because information about the topics is always readily available when children are choosing among topics.</li>
