@@ -19,8 +19,8 @@
       </thead>
       <tbody>
       <tr class="var-table-section-start">
-        <td class="var-table-section" rowspan="12"><span class="var-table-section-label">Exploration stream</span></td>
-        <td class="var-table-kind var-table-kind--recoded" rowspan="4">
+        <td class="var-table-section" rowspan="13"><span class="var-table-section-label">Exploration stream</span></td>
+        <td class="var-table-kind var-table-kind--recoded" rowspan="5">
           <div class="var-table-kind-stack" aria-label="Variables recoded">
             <span class="var-table-kind-label">Variables recoded</span>
           </div>
@@ -36,8 +36,13 @@
       </tr>
       <tr>
         <td class="var-table-label">Board state after the press</td>
-        <td class="var-table-from"><tt>bb_ex_click_<span class="var-io">input</span>_new_state</tt><br><tt>bb_ex_click_<span class="var-io">output</span>_new_state</tt></td>
-        <td class="var-table-def">Blank / <tt>N/A</tt> cleaned to missing.</td>
+        <td class="var-table-from"><tt>bb_ex_click_<span class="var-io">input</span>_new_state</tt></td>
+        <td class="var-table-def">Blank / <tt>N/A</tt> cleaned to missing for the <span class="var-io">input</span> state.</td>
+      </tr>
+      <tr>
+        <td class="var-table-label">Board state after the press</td>
+        <td class="var-table-from"><tt>bb_ex_click_<span class="var-io">output</span>_new_state</tt></td>
+        <td class="var-table-def">Blank / <tt>N/A</tt> cleaned to missing for the <span class="var-io">output</span> state.</td>
       </tr>
       <!--
       <tr>

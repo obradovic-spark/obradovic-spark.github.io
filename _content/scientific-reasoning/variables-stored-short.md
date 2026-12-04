@@ -1,12 +1,9 @@
-<details class="io-map-panel var-group">
-  <summary class="var-group-heading">
-    <span class="io-map-mark" aria-hidden="true"></span>
+<div class="io-map-panel var-group var-group--static var-group--session">
+  <div class="var-group-heading">
     <span class="var-group-title">Session identifiers</span>
-    <span class="io-map-hint io-map-hint--show">(Click here to display)</span>
-    <span class="io-map-hint io-map-hint--hide">(Click to hide)</span>
-  </summary>
+  </div>
   <div class="var-group-body">
-    <table class="var-table">
+    <table class="var-table var-table--session">
       <thead>
         <tr>
           <th class="var-table-label"></th>
@@ -28,7 +25,7 @@
       </tbody>
     </table>
   </div>
-</details>
+</div>
 
 <details class="io-map-panel var-group">
   <summary class="var-group-heading">

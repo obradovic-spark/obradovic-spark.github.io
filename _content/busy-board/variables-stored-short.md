@@ -1,13 +1,9 @@
-<details class="io-map-panel var-group">
-  <summary class="var-group-heading">
-    <span class="io-map-mark" aria-hidden="true"></span>
+<div class="io-map-panel var-group var-group--static var-group--session">
+  <div class="var-group-heading">
     <span class="var-group-title">Session identifiers</span>
-    <span class="var-group-blurb">Participant ID and session date</span>
-    <span class="io-map-hint io-map-hint--show">(Click here to display)</span>
-    <span class="io-map-hint io-map-hint--hide">(Click to hide)</span>
-  </summary>
+  </div>
   <div class="var-group-body">
-    <table class="var-table">
+    <table class="var-table var-table--session">
       <thead>
         <tr>
           <th class="var-table-label"></th>
@@ -34,7 +30,7 @@
       </tbody>
     </table>
   </div>
-</details>
+</div>
 
 <details class="io-map-panel var-group">
   <summary class="var-group-heading">
@@ -65,14 +61,14 @@
           <td class="var-table-def">Seconds from the start of exploration.</td>
         </tr>
         <tr>
-          <td class="var-table-label">Object part clicked</td>
-          <td class="var-table-from"><tt>bb_ex_click_object_part</tt></td>
-          <td class="var-table-def">Finer-grained part label (used later for press counting).</td>
+          <td class="var-table-label">Board state after the press</td>
+          <td class="var-table-from"><tt>bb_ex_click_<span class="var-io">input</span>_new_state</tt></td>
+          <td class="var-table-def">State of the <span class="var-io">input</span> after the press.</td>
         </tr>
         <tr>
           <td class="var-table-label">Board state after the press</td>
-          <td class="var-table-from"><tt>bb_ex_click_<span class="var-io">input</span>_new_state</tt><br><tt>bb_ex_click_<span class="var-io">output</span>_new_state</tt></td>
-          <td class="var-table-def">State of the input pressed and the output associated with it after the press.</td>
+          <td class="var-table-from"><tt>bb_ex_click_<span class="var-io">output</span>_new_state</tt></td>
+          <td class="var-table-def">State of the associated <span class="var-io">output</span> after the press.</td>
         </tr>
         <tr>
           <td class="var-table-label">"X" button presses during exploration</td>
@@ -125,7 +121,7 @@
         <li>Item 10 is logged separately (<tt>answer</tt>, <tt>rt</tt>). Children are asked to identify the output state predicted by the input state of the predictive contingency (the color of the input predicts the color of the output). Children are presented with 3 answer choices.</li>
       </ul>
     </div>
-    <table class="var-table">
+    <table class="var-table var-table--vcenter">
       <thead>
         <tr>
           <th class="var-table-label"></th>

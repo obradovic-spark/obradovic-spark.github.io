@@ -2888,6 +2888,23 @@ details.var-group[open] > summary.var-group-heading {
   table-layout: fixed;
 }
 
+.var-table.var-table--session {
+  width: 100%;
+  max-width: 42rem;
+  margin: 0 auto;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1.5px solid color-mix(in srgb, var(--task-accent) 45%, var(--border));
+  border-radius: 0.55rem;
+  overflow: hidden;
+}
+
+.var-table.var-table--session th,
+.var-table.var-table--session td {
+  padding-left: 0.7rem;
+  padding-right: 0.7rem;
+}
+
 .var-table th,
 .var-table td {
   border: none;
@@ -2897,6 +2914,11 @@ details.var-group[open] > summary.var-group-heading {
   font-size: 0.98rem;
   line-height: 1.45;
   text-align: left;
+}
+
+.var-table.var-table--vcenter th,
+.var-table.var-table--vcenter td {
+  vertical-align: middle;
 }
 
 .var-table th {
@@ -2950,7 +2972,8 @@ details.var-group[open] > summary.var-group-heading {
   word-break: break-word;
 }
 
-.var-table .var-table-from .tt .var-io {
+.var-table .var-table-from .tt .var-io,
+.var-table .var-table-def .var-io {
   color: #e11d48;
   font-weight: 800;
 }
@@ -3247,6 +3270,11 @@ body[data-active-task]:not([data-active-task="busy-board"]) .var-table--full .va
 .report-body .metric-table .metric-name {
   width: 7.25rem;
   max-width: 7.25rem;
+}
+
+body[data-active-task="busy-board"] .report-body .metric-table .metric-name {
+  width: 11.5rem;
+  max-width: 11.5rem;
 }
 
 .report-body .stage-table .metric-name {
@@ -3629,6 +3657,17 @@ body[data-active-task]:not([data-active-task="busy-board"]) .var-table--full .va
 
 .pipeline-stage-list tt {
   font-size: 0.88em;
+}
+
+.pipeline-stage-list tt.pipeline-fn {
+  display: inline;
+  font-weight: 700;
+  color: var(--task-accent-deep, #be185d);
+  background: color-mix(in srgb, var(--task-accent, #ec4899) 18%, #fff);
+  border: 1px solid color-mix(in srgb, var(--task-accent, #ec4899) 38%, var(--border));
+  border-radius: 0.3rem;
+  padding: 0.08em 0.38em;
+  white-space: nowrap;
 }
 
 @media (max-width: 820px) {

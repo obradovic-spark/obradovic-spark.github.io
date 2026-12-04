@@ -2,7 +2,7 @@
   <section class="pipeline-stage" role="listitem">
     <h4 class="pipeline-stage-title">Read CSV</h4>
     <ul class="pipeline-stage-list">
-      <li><tt>wm_process_trial</tt>: reads a raw Pavlovia CSV and keeps the Memory Game rows</li>
+      <li><tt class="pipeline-fn">wm_process_trial()</tt>: reads a raw Pavlovia CSV and keeps the Memory Game rows</li>
     </ul>
   </section>
 
@@ -11,8 +11,8 @@
   <section class="pipeline-stage" role="listitem">
     <h4 class="pipeline-stage-title">Extract information</h4>
     <ul class="pipeline-stage-list">
-      <li><tt>wm_assign_data_type</tt>: marks each row as a trial, a tap, <!-- an asterisk press, --> a quit press, or a tap to leave out</li>
-      <li><tt>wm_trial_data</tt>: numbers the trials and lines each tap up with its place in the target sequence</li>
+      <li><tt class="pipeline-fn">wm_assign_data_type()</tt>: marks each row as a trial, a tap, <!-- an asterisk press, --> a quit press, or a tap to leave out</li>
+      <li><tt class="pipeline-fn">wm_trial_data()</tt>: numbers the trials and lines each tap up with its place in the target sequence</li>
     </ul>
   </section>
 
@@ -21,8 +21,8 @@
   <section class="pipeline-stage" role="listitem">
     <h4 class="pipeline-stage-title">Compute composite metrics</h4>
     <ul class="pipeline-stage-list">
-      <li><tt>wm_trial_score</tt>: 1 when a finished sequence matches the target, and 1 when a single tap matches its place</li>
-      <li><tt>wm_comp_data</tt>: practice counts and the number of correct forward and backward test trials</li>
+      <li><tt class="pipeline-fn">wm_trial_score()</tt>: 1 when a finished sequence matches the target, and 1 when a single tap matches its place</li>
+      <li><tt class="pipeline-fn">wm_comp_data()</tt>: practice counts and the number of correct forward and backward test trials</li>
     </ul>
   </section>
 </div>
