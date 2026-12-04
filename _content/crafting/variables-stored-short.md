@@ -20,8 +20,13 @@
         </tr>
         <tr>
           <td class="var-table-label">Object selected</td>
-          <td class="var-table-from"><tt>cr_object_selected</tt>, <tt>cr_object_rt</tt></td>
-          <td class="var-table-def">The piece the child touched, including a <tt>type0</tt> or <tt>type1</tt> prefix, and the time of that touch.</td>
+          <td class="var-table-from"><tt>cr_object_selected</tt></td>
+          <td class="var-table-def">The piece the child touched, including a <tt>type0</tt> or <tt>type1</tt> prefix.</td>
+        </tr>
+        <tr>
+          <td class="var-table-label">Selection time</td>
+          <td class="var-table-from"><tt>cr_object_rt</tt></td>
+          <td class="var-table-def">The time of that touch.</td>
         </tr>
         <tr>
           <td class="var-table-label">Object made</td>
@@ -50,8 +55,18 @@
       <tbody>
         <tr>
           <td class="var-table-label">X button</td>
-          <td class="var-table-from"><tt>cr_x_button</tt>, <tt>cr_x_button_rt</tt>, <tt>cr_x_yes</tt></td>
-          <td class="var-table-def">An X press, its time, and the confirm.</td>
+          <td class="var-table-from"><tt>cr_x_button</tt></td>
+          <td class="var-table-def">An X press.</td>
+        </tr>
+        <tr>
+          <td class="var-table-label">X button time</td>
+          <td class="var-table-from"><tt>cr_x_button_rt</tt></td>
+          <td class="var-table-def">The time of that X press.</td>
+        </tr>
+        <tr>
+          <td class="var-table-label">X confirm</td>
+          <td class="var-table-from"><tt>cr_x_yes</tt></td>
+          <td class="var-table-def">The confirm that followed the X press.</td>
         </tr>
         <!--
         <tr>
