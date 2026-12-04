@@ -26,7 +26,7 @@
       <li><tt>score_afc</tt>: 1 when the click is in the keyed place, 0 otherwise</li>
       <li><tt>score_scene</tt>: 1 when the plant at the click matches the keyed plant</li>
       <li><tt>score_multiselect</tt>: 1 only when every target is on and no distractor is on</li>
-      <li><tt>sr_score_duration</tt>: time on the whole task and time on item screens, by block</li>
+      <li><tt>sr_score_duration</tt>: time on item screens, by block</li>
       <li><tt>sr_task_trajectory</tt>: one accuracy column per item, in screen order</li>
     </ul>
   </section>

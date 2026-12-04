@@ -36,7 +36,6 @@
       <td class="metric-name">Time on the task</td>
       <td class="metric-def">
         <ul class="metric-def-list">
-          <li><b><tt>total_time</tt></b>: span from the first timed start to the last timed end, including intro screens</li>
           <li><b><tt>total_rt</tt></b>: sum of time on item screens only</li>
           <li><b><tt>b1_rt</tt></b> through <b><tt>b6_rt</tt></b>: that item-screen sum within each block</li>
         </ul>

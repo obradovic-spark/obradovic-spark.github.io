@@ -213,8 +213,8 @@
       </thead>
       <tbody>
       <tr class="var-table-section-start">
-        <td class="var-table-section" rowspan="10"><span class="var-table-section-label">Session exit, time, and scores</span></td>
-        <td class="var-table-kind var-table-kind--created" rowspan="10">
+        <td class="var-table-section" rowspan="9"><span class="var-table-section-label">Session exit, time, and scores</span></td>
+        <td class="var-table-kind var-table-kind--created" rowspan="9">
           <div class="var-table-kind-stack" aria-label="Variables created">
             <span class="var-table-kind-label">Variables created</span>
           </div>
@@ -254,11 +254,6 @@
         <td class="var-table-label">End session taps</td>
         <td class="var-table-from"><tt>sr_nEndSession</tt></td>
         <td class="var-table-def">Count of End session taps, including taps that did not close the menu.</td>
-      </tr>
-      <tr>
-        <td class="var-table-label">Total time</td>
-        <td class="var-table-from"><tt>total_time</tt></td>
-        <td class="var-table-def">Seconds from the first timed start to the last timed end. Intro screens between items are included.</td>
       </tr>
       <tr>
         <td class="var-table-label">Time on item screens</td>
