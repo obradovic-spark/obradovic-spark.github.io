@@ -1,2 +1,1 @@
-- Curiosity
-- Exploration
+- Working memory
