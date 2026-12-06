@@ -1562,6 +1562,139 @@ body[data-active-task="challenging-situations"] {
   max-width: 28rem;
 }
 
+.format-screen-flow__shot--fit {
+  flex-basis: auto;
+  width: min(100%, 28rem);
+  max-width: 28rem;
+  height: auto;
+  background: color-mix(in srgb, var(--task-accent, #2563eb) 12%, var(--surface));
+  border: 2px solid color-mix(in srgb, var(--task-accent-deep, #1e40af) 55%, #d6d3d1);
+}
+
+.format-screen-flow__shot--fit img {
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  background: transparent;
+}
+
+.report-body .wm-phase-icon {
+  display: inline-block;
+  height: 1.35em;
+  width: auto;
+  vertical-align: -0.28em;
+  margin: 0 0.12em;
+}
+
+.format-screen-flow--wm-phases {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.75rem;
+  max-width: 34rem;
+  margin: 1.15rem auto 1.25rem;
+}
+
+.format-screen-flow--wm-phases .format-screen-flow__version-row {
+  display: grid;
+  grid-template-columns: 8.75rem minmax(0, 1fr);
+  column-gap: 0.65rem;
+  align-items: center;
+}
+
+.format-screen-flow--wm-phases .format-screen-flow__version-label {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0;
+  background: none;
+  border: none;
+  text-align: right;
+}
+
+.format-screen-flow--wm-phases .format-screen-flow__version-label-text {
+  display: inline-block;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #1c1917;
+  writing-mode: horizontal-tb;
+  transform: none;
+  white-space: normal;
+  text-align: right;
+}
+
+.format-screen-flow--wm-phases .format-screen-flow__pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  column-gap: 0.45rem;
+  align-items: center;
+  padding: 0.4rem 0.5rem;
+  background: transparent;
+  border: 2px solid color-mix(in srgb, var(--task-accent-deep, #1e40af) 50%, #d6d3d1);
+  border-radius: calc(var(--radius) - 0.15rem);
+}
+
+.format-screen-flow--wm-phases .format-screen-flow__arrow {
+  font-size: 1.35rem;
+  color: var(--task-accent-deep, #1e40af);
+}
+
+.format-screen-flow--wm-phases .format-screen-flow__shot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+.format-screen-flow--wm-phases .format-screen-flow__shot img {
+  width: 100%;
+  height: auto;
+  max-height: 9.5rem;
+  object-fit: contain;
+  object-position: center;
+  background: transparent;
+}
+
+@media (max-width: 52rem) {
+  .format-screen-flow--wm-phases {
+    max-width: 100%;
+  }
+
+  .format-screen-flow--wm-phases .format-screen-flow__version-row {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0.35rem;
+  }
+
+  .format-screen-flow--wm-phases .format-screen-flow__version-label {
+    justify-content: flex-start;
+  }
+
+  .format-screen-flow--wm-phases .format-screen-flow__version-label-text {
+    text-align: left;
+  }
+
+  .format-screen-flow--wm-phases .format-screen-flow__pair {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0.45rem;
+    justify-items: center;
+  }
+
+  .format-screen-flow--wm-phases .format-screen-flow__arrow {
+    transform: rotate(90deg);
+  }
+}
+
 .format-screen-flow__shot--item {
   padding: 0;
   overflow: hidden;
