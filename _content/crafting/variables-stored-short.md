@@ -21,7 +21,7 @@
         <tr>
           <td class="var-table-label">Object selected</td>
           <td class="var-table-from"><tt>cr_object_selected</tt></td>
-          <td class="var-table-def">The piece the child touched, including a <tt>type0</tt> or <tt>type1</tt> prefix.</td>
+          <td class="var-table-def">The object touched by the child, including a <tt>type0</tt> or <tt>type1</tt> prefix identifying whether it was a basic or a secondary object, respectively.</td>
         </tr>
         <tr>
           <td class="var-table-label">Selection time</td>
@@ -56,7 +56,7 @@
         <tr>
           <td class="var-table-label">X button</td>
           <td class="var-table-from"><tt>cr_x_button</tt></td>
-          <td class="var-table-def">An X press.</td>
+          <td class="var-table-def">An press on the X button.</td>
         </tr>
         <tr>
           <td class="var-table-label">X button time</td>
@@ -66,7 +66,7 @@
         <tr>
           <td class="var-table-label">X confirm</td>
           <td class="var-table-from"><tt>cr_x_yes</tt></td>
-          <td class="var-table-def">The confirm that followed the X press.</td>
+          <td class="var-table-def">Whether the child confirmed an exploration end after an X press.</td>
         </tr>
         <!--
         <tr>
