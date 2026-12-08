@@ -1606,12 +1606,23 @@ body[data-active-task="challenging-situations"] {
 
 .format-screen-flow--wm-phases .format-screen-flow__version-label {
   display: flex;
-  align-items: center;
-  justify-content: flex-end;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 0.15rem;
   padding: 0;
   background: none;
   border: none;
   text-align: right;
+}
+
+.format-screen-flow--wm-phases .format-screen-flow__version-phase {
+  display: block;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.12rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--task-accent-deep, #1e40af);
 }
 
 .format-screen-flow--wm-phases .format-screen-flow__version-label-text {
@@ -1688,9 +1699,11 @@ body[data-active-task="challenging-situations"] {
   }
 
   .format-screen-flow--wm-phases .format-screen-flow__version-label {
+    align-items: flex-start;
     justify-content: flex-start;
   }
 
+  .format-screen-flow--wm-phases .format-screen-flow__version-phase,
   .format-screen-flow--wm-phases .format-screen-flow__version-label-text {
     text-align: left;
   }

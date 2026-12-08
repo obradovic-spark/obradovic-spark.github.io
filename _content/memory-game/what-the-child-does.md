@@ -11,7 +11,10 @@ With a short tutorial, children are instructed to memorize the sequence of squar
 
 <div class="format-screen-flow format-screen-flow--wm-phases" role="group" aria-label="Memory Game watch and repeat phases">
   <div class="format-screen-flow__version-row">
-    <span class="format-screen-flow__version-label"><span class="format-screen-flow__version-label-text">Watch and memorize</span></span>
+    <span class="format-screen-flow__version-label">
+      <span class="format-screen-flow__version-phase">Phase 1:</span>
+      <span class="format-screen-flow__version-label-text">Watch and memorize</span>
+    </span>
     <div class="format-screen-flow__pair">
       <figure class="format-screen-flow__shot">
         <img src="{{ '/assets/images/memory/screen_see1.png' | relative_url }}" alt="Watch phase: Frankie appears on one square while the glasses icon is shown">
@@ -24,7 +27,10 @@ With a short tutorial, children are instructed to memorize the sequence of squar
   </div>
 
   <div class="format-screen-flow__version-row">
-    <span class="format-screen-flow__version-label"><span class="format-screen-flow__version-label-text">Repeat pattern</span></span>
+    <span class="format-screen-flow__version-label">
+      <span class="format-screen-flow__version-phase">Phase 2:</span>
+      <span class="format-screen-flow__version-label-text">Repeat pattern</span>
+    </span>
     <div class="format-screen-flow__pair">
       <figure class="format-screen-flow__shot">
         <img src="{{ '/assets/images/memory/screen_do1.png' | relative_url }}" alt="Repeat phase: empty grid with the pointing-hand icon shown">
