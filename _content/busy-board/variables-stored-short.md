@@ -15,7 +15,7 @@
         <tr>
           <td class="var-table-label">Child ID</td>
           <td class="var-table-from"><tt>participant</tt></td>
-          <td class="var-table-def">Checked against the filename id during processing.</td>
+          <td class="var-table-def">Used as the session child id during processing. Files with a blank value or more than one id are dropped.</td>
         </tr>
         <tr>
           <td class="var-table-label">Session date/time</td>
